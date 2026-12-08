@@ -424,27 +424,30 @@ export default function PlanView({ request, example, saved }: PlanViewProps) {
             </div>
 
             {/* Tabs (+ day chips on the itinerary) */}
-            <div className="sticky top-16 z-30 -mx-3 mt-6 border-b border-line bg-bg/90 px-3 backdrop-blur-xl sm:-mx-6 sm:px-6 xl:-mx-10 xl:px-10">
-              <div role="tablist" aria-label="Plan sections" className="no-scrollbar flex gap-1 overflow-x-auto">
+            <div className="sticky top-16 z-30 -mx-3 mt-8 border-b border-line bg-bg/90 px-3 py-3 backdrop-blur-xl sm:-mx-6 sm:px-6 xl:-mx-10 xl:px-10">
+              <div role="tablist" aria-label="Plan sections"
+                className="no-scrollbar flex gap-1 overflow-x-auto rounded-2xl border border-line bg-surface-2/70 p-1">
                 {tabs.map((t) => (
                   <button key={t.id} role="tab" aria-selected={tab === t.id} onClick={() => setTab(t.id)}
-                    className={`relative flex shrink-0 items-center gap-2 px-3.5 py-3.5 text-sm font-semibold transition ${tab === t.id ? "text-ink" : "text-ink-3 hover:text-ink-2"}`}>
-                    <t.icon className="size-4" aria-hidden /> {t.label}
-                    {t.badge ? <span className="grid size-5 place-items-center rounded-full bg-amber-soft text-[11px] text-amber">{t.badge}</span> : null}
-                    {tab === t.id && <motion.span layoutId="tab-underline" className="absolute inset-x-2 -bottom-px h-[3px] rounded-full bg-accent" />}
+                    className={`relative flex min-w-fit flex-1 items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-sm font-semibold transition sm:px-4 ${tab === t.id ? "text-ink" : "text-ink-3 hover:text-ink"}`}>
+                    {tab === t.id && <motion.span layoutId="tab-pill" className="absolute inset-0 rounded-xl bg-surface-1 shadow-card ring-1 ring-line" transition={{ type: "spring", stiffness: 400, damping: 34 }} />}
+                    <t.icon className="relative hidden size-4 sm:block" aria-hidden />
+                    <span className="relative">{t.label}</span>
+                    {t.badge ? <span className="relative grid size-5 place-items-center rounded-full bg-amber-soft text-[11px] text-amber">{t.badge}</span> : null}
                   </button>
                 ))}
               </div>
               {tab === "itinerary" && (
-                <nav aria-label="Days" className="no-scrollbar -mx-1 flex gap-1.5 overflow-x-auto px-1 pb-3">
+                <nav aria-label="Days" className="no-scrollbar -mx-1 mt-3 flex gap-2 overflow-x-auto px-1 py-0.5">
                   <button onClick={() => goToDay(null)}
-                    className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-semibold transition ${selectedDay == null ? "bg-ink text-bg" : "bg-surface-1 text-ink-2 ring-1 ring-line hover:text-ink"}`}>
+                    className={`flex shrink-0 items-center rounded-2xl px-4 py-2 text-sm font-semibold transition ${selectedDay == null ? "bg-ink text-bg shadow-card" : "bg-surface-1 text-ink-2 ring-1 ring-line hover:text-ink hover:ring-line-strong"}`}>
                     All days
                   </button>
                   {it.days.map((d) => (
                     <button key={d.day} onClick={() => goToDay(d.day)}
-                      className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-semibold transition ${selectedDay === d.day ? "bg-ink text-bg" : "bg-surface-1 text-ink-2 ring-1 ring-line hover:text-ink"}`}>
-                      Day {d.day}{d.date ? <span className="ml-1.5 font-medium opacity-70">{niceDate(d.date, { weekday: undefined })}</span> : null}
+                      className={`flex shrink-0 flex-col items-start rounded-2xl px-4 py-1.5 text-left leading-tight transition ${selectedDay === d.day ? "bg-ink text-bg shadow-card" : "bg-surface-1 text-ink-2 ring-1 ring-line hover:text-ink hover:ring-line-strong"}`}>
+                      <span className="text-sm font-semibold">Day {d.day}</span>
+                      {d.date ? <span className="text-[11px] font-medium opacity-70">{niceDate(d.date)}</span> : null}
                     </button>
                   ))}
                 </nav>
