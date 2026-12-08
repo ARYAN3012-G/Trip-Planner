@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/* TripPilot theme: night-sky navy, sunset amber for actions, lagoon teal for highlights. */
+:root {
+  --bg: #070b14;
+  --surface-1: #0f1626;
+  --surface-2: #151e33;
+  --line: rgb(255 255 255 / 0.08);
+  --text-primary: #eef2f8;
+  --text-secondary: #9aa6bd;
+  --text-muted: #67728a;
+  --accent: #f5b14c;
+  --accent-strong: #ff9a3c;
+  --teal: #2dd4bf;
+
+  /* Budget chart: validated categorical slots (dark mode) */
+  --series-1: #338ced; /* stay */
+  --series-2: #e76624; /* transport */
+  --series-3: #00a888; /* activities */
+  --series-4: #d28e05; /* food */
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-ink: var(--text-primary);
+  --color-ink-2: var(--text-secondary);
+  --color-ink-3: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-teal: var(--teal);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-fraunces);
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgb(245 177 76 / 0.35);
+}
+
+/* Soft aurora behind the hero */
+.aurora {
+  background:
+    radial-gradient(60% 50% at 20% 10%, rgb(45 212 191 / 0.16), transparent 60%),
+    radial-gradient(50% 40% at 85% 20%, rgb(245 177 76 / 0.14), transparent 60%),
+    radial-gradient(70% 60% at 50% 100%, rgb(51 140 237 / 0.12), transparent 70%);
+}
+
+.glass {
+  background: rgb(15 22 38 / 0.62);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--line);
+}
+
+.text-gradient {
+  background: linear-gradient(100deg, #fff 10%, var(--accent) 55%, var(--teal) 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Shimmer for loading placeholders */
+@keyframes shimmer {
+  from { background-position: -400px 0; }
+  to { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--surface-1) 0%, var(--surface-2) 50%, var(--surface-1) 100%);
+  background-size: 800px 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+
+/* MapLibre popups in the dark theme */
+.maplibregl-popup-content {
+  background: var(--surface-2) !important;
+  color: var(--text-primary);
+  border: 1px solid var(--line);
+  border-radius: 12px !important;
+  padding: 10px 12px !important;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+.maplibregl-popup-tip {
+  border-top-color: var(--surface-2) !important;
+  border-bottom-color: var(--surface-2) !important;
+}
+.maplibregl-popup-close-button {
+  color: var(--text-secondary);
+}
+.maplibregl-ctrl-attrib {
+  background: rgb(7 11 20 / 0.7) !important;
+  color: var(--text-muted) !important;
+}
+.maplibregl-ctrl-attrib a {
+  color: var(--text-secondary) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Numbered map pins */
+.trip-pin {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  font: 600 12px/1 var(--font-inter), system-ui, sans-serif;
+  color: #1a1206;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+  box-shadow: 0 4px 14px -2px rgb(245 177 76 / 0.6);
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s, background 0.2s;
+}
+.trip-pin:hover { transform: scale(1.15); }
+.trip-pin[data-active="0"] {
+  background: var(--surface-2);
+  color: var(--text-secondary);
+  box-shadow: none;
+  opacity: 0.7;
+}
+
+/* Print / Save as PDF: light layout, no map, and every scroll-in animation forced visible. */
+@media print {
+  :root {
+    --bg: #ffffff;
+    --surface-1: #ffffff;
+    --surface-2: #f3f4f6;
+    --line: #e5e7eb;
+    --text-primary: #111827;
+    --text-secondary: #374151;
+    --text-muted: #6b7280;
+  }
+  html, body { background: #fff !important; color: #111827 !important; }
+  * { opacity: 1 !important; transform: none !important; box-shadow: none !important; text-shadow: none !important; }
+  .glass { background: #fff !important; backdrop-filter: none !important; }
+  aside, header, .maplibregl-map, .print\:hidden, details { display: none !important; }
+  section { break-inside: avoid; }
+  .text-gradient { color: #111827 !important; background: none !important; }
+  .fixed { display: none !important; }
+}

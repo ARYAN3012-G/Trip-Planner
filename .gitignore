@@ -1,0 +1,25 @@
+# Secrets (also ignored by the repo root .gitignore)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.cache/
+*.egg-info/
+build/
+
+# Node (web/)
+node_modules/
+.next/
+out/
+
+# Training artifacts
+training/outputs/
+training/data/*.jsonl
+*.safetensors
+*.gguf

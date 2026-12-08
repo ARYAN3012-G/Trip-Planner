@@ -1,0 +1,10 @@
+#!/bin/sh
+# Stops the commit if a staged file contains an API key, password or .env file.
+# Enable once per clone:  git config core.hooksPath .githooks
+for py in python python3 py; do
+  if command -v "$py" >/dev/null 2>&1; then
+    exec "$py" "$(git rev-parse --show-toplevel)/scripts/check_secrets.py"
+  fi
+done
+echo "pre-commit: Python not found, so the secret check could not run. Commit stopped." >&2
+exit 1
