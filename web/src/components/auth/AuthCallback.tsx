@@ -33,9 +33,9 @@ export default function AuthCallback() {
     <main className="grid min-h-dvh place-items-center px-6 text-center">
       {error ? (
         <div role="alert">
-          <h1 className="font-display text-3xl font-semibold">Couldn&apos;t sign you in</h1>
+          <h1 className="text-3xl font-bold">Couldn&apos;t sign you in</h1>
           <p className="mt-2 max-w-md text-ink-2">{error}</p>
-          <Link href="/" className="mt-6 inline-block rounded-full bg-accent px-5 py-2.5 font-semibold text-[#1a1206]">Back home</Link>
+          <Link href="/" className="mt-6 inline-flex h-11 items-center justify-center rounded-full bg-ink px-6 font-semibold text-bg transition hover:opacity-90">Back home</Link>
         </div>
       ) : (
         <p className="text-ink-2" aria-live="polite">Signing you in…</p>

@@ -92,3 +92,14 @@ def test_map_outage_marks_places_unchecked(fake_tools, monkeypatch):
     assert {a.place.status for d in res.itinerary.days for a in d.activities} == {"unchecked"}
     assert res.issues == [] and res.fix_rounds == 0
     assert any("not checked" in s.message for s in res.steps)
+
+
+def test_keeps_the_better_plan_when_a_fix_makes_it_worse(fake_tools):
+    replies = iter([plan_json(beach_day=1, cost=1000)]          # draft: one rain warning (95)
+                   + [plan_json(beach_day=1, cost=20000)] * 2)  # "fixes" blow the budget (80)
+    llm = LLM([("fake", lambda s, u: next(replies))])
+    res = plan_trip(REQ, llm, Settings(_env_file=None, max_fix_rounds=2))
+    assert res.fix_rounds == 2
+    assert res.score == 95 and [i.kind for i in res.issues] == ["weather"]
+    assert res.itinerary.days[0].activities[0].est_cost == 1000
+    assert res.itinerary.days[0].date == date(2027, 1, 10)  # the kept plan is the enriched one

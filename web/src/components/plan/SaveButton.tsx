@@ -48,7 +48,7 @@ export default function SaveButton({ request, result, planKey, savedId, onSaved,
   if (savedId) {
     return (
       <Link href="/trips" title="Open My trips"
-        className="flex items-center gap-1.5 rounded-full border border-teal/40 bg-teal/10 px-3 py-1.5 text-sm text-teal">
+        className="flex h-10 items-center gap-2 rounded-full bg-teal-soft px-3 text-sm font-semibold text-teal sm:px-4">
         <BookmarkCheck className="size-4" aria-hidden /> <span className="hidden sm:inline">Saved</span>
       </Link>
     );
@@ -68,8 +68,8 @@ export default function SaveButton({ request, result, planKey, savedId, onSaved,
           setBusy(false);
         }
       }}
-      className={`flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold transition disabled:opacity-70 ${error
-        ? "border border-[#ff6b5a]/50 text-[#ff8a7a]" : "bg-accent text-[#1a1206] hover:bg-accent-strong"}`}
+      className={`flex h-10 items-center gap-2 rounded-full px-3 text-sm font-semibold transition disabled:opacity-70 sm:px-4 ${error
+        ? "border border-danger/50 text-danger" : "bg-ink text-bg hover:opacity-90"}`}
     >
       {busy ? <Loader2 className="size-4 animate-spin" aria-hidden /> : <Bookmark className="size-4" aria-hidden />}
       <span className="hidden sm:inline">{error ? "Retry save" : "Save"}</span>

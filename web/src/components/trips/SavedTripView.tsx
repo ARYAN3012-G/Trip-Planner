@@ -29,9 +29,9 @@ export default function SavedTripView({ id }: { id: string }) {
         <SignInPrompt title="This trip is saved privately" body="Sign in with the Google account that saved it to open it." />
       ) : (
         <div className="text-center" role="alert">
-          <h1 className="font-display text-3xl font-semibold">{notFound ? "Trip not found" : "Couldn't open this trip"}</h1>
+          <h1 className="text-3xl font-bold">{notFound ? "Trip not found" : "Couldn't open this trip"}</h1>
           <p className="mt-2 text-ink-2">{notFound ? "It may have been deleted, or it was saved by another account." : error}</p>
-          <Link href="/trips" className="mt-6 inline-block rounded-full bg-accent px-5 py-2.5 font-semibold text-[#1a1206]">My trips</Link>
+          <Link href="/trips" className="mt-6 inline-flex h-11 items-center justify-center rounded-full bg-ink px-6 font-semibold text-bg transition hover:opacity-90">My trips</Link>
         </div>
       )}
     </main>

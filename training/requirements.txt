@@ -1,0 +1,9 @@
+# GPU training venv (separate from the API venv). Install torch first, from the CUDA index:
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+#   pip install -r requirements.txt
+accelerate==1.16.0
+bitsandbytes==0.50.2
+datasets==5.2.0
+peft==0.22.0
+transformers==5.27.0
+trl==1.19.0

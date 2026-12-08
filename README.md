@@ -9,7 +9,7 @@ travel times, budget, holidays) and **fixes what fails** before showing it.
 | [api/](api/) | Agent + HTTP API (Python, FastAPI, LangGraph) — working, tested |
 | [web/](web/) | Website (Next.js 16) — working: live planning, map, budget, checks, calendar export, PDF, installable app, Google sign-in, saved trips |
 | [api/db/migrations/](api/db/migrations/) | Supabase tables (saved trips, Row Level Security) — applied |
-| training/ | Fine-tuning (SFT + DPO on checked plans) — later |
+| [training/](training/) | Fine-tuning (SFT + DPO on checked plans, Qwen3-1.7B QLoRA) — pipeline built and tested; teacher data being generated |
 
 Secrets live in `.env` (git-ignored); see `.env.example` for every key and where to get it.
 

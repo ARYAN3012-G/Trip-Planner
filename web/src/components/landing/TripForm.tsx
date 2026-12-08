@@ -1,29 +1,46 @@
 "use client";
 
-import { CalendarDays, Coins, Gauge, MapPin, Sparkles, Users, X } from "lucide-react";
+import { ArrowLeft, CalendarDays, Coins, Gauge, MapPin, Minus, Plus, Sparkles, Users, X } from "lucide-react";
 import { useState } from "react";
 import type { GroupType, Pace, TripRequest } from "@/lib/types";
 
-const GROUPS: GroupType[] = ["solo", "couple", "family", "friends"];
+const GROUPS: { value: GroupType; label: string; emoji: string }[] = [
+  { value: "solo", label: "Solo", emoji: "🎒" },
+  { value: "couple", label: "Couple", emoji: "💑" },
+  { value: "family", label: "Family", emoji: "👨‍👩‍👧" },
+  { value: "friends", label: "Friends", emoji: "🎉" },
+];
 const PACES: { value: Pace; label: string; hint: string }[] = [
   { value: "relaxed", label: "Relaxed", hint: "2–3 stops a day" },
   { value: "balanced", label: "Balanced", hint: "3–4 stops a day" },
-  { value: "packed", label: "Packed", hint: "see it all" },
+  { value: "packed", label: "Packed", hint: "See it all" },
 ];
 
-function Field({ icon: Icon, label, children }: { icon: typeof MapPin; label: string; children: React.ReactNode }) {
+function Label({ icon: Icon, children }: { icon: typeof MapPin; children: React.ReactNode }) {
   return (
-    <label className="flex flex-col gap-1.5">
-      <span className="flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-ink-3">
-        <Icon className="size-3.5" aria-hidden /> {label}
-      </span>
-      {children}
-    </label>
+    <span className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-ink-3">
+      <Icon className="size-3.5" aria-hidden /> {children}
+    </span>
   );
 }
 
 const input =
-  "w-full rounded-xl border border-line bg-surface-2/70 px-3 py-2.5 text-[15px] text-ink outline-none transition focus:border-accent/60 focus:ring-2 focus:ring-accent/20";
+  "h-12 w-full rounded-2xl border border-line bg-surface-2/60 px-4 text-[15px] text-ink outline-none transition focus:border-accent/60 focus:bg-surface-1 focus:ring-4 focus:ring-accent/10";
+
+function Stepper({ value, min, max, onChange, label }: { value: number; min: number; max: number; onChange: (n: number) => void; label: string }) {
+  const btn = "grid size-9 place-items-center rounded-xl text-ink-2 transition hover:bg-surface-1 hover:text-ink disabled:opacity-30";
+  return (
+    <div className="flex h-12 items-center justify-between rounded-2xl border border-line bg-surface-2/60 px-1.5">
+      <button type="button" className={btn} onClick={() => onChange(Math.max(min, value - 1))} disabled={value <= min} aria-label={`Fewer ${label}`}>
+        <Minus className="size-4" aria-hidden />
+      </button>
+      <span className="text-[15px] font-semibold tabular-nums" aria-live="polite">{value}</span>
+      <button type="button" className={btn} onClick={() => onChange(Math.min(max, value + 1))} disabled={value >= max} aria-label={`More ${label}`}>
+        <Plus className="size-4" aria-hidden />
+      </button>
+    </div>
+  );
+}
 
 export default function TripForm({
   initial,
@@ -46,92 +63,98 @@ export default function TripForm({
 
   return (
     <form
-      className="glass rounded-3xl p-5 sm:p-6"
+      className="card rounded-[28px] p-5 text-left shadow-pop sm:p-7"
       onSubmit={(e) => {
         e.preventDefault();
         if (r.destination.trim()) onSubmit({ ...r, destination: r.destination.trim() });
       }}
     >
-      <div className="mb-4 flex items-start justify-between gap-3">
+      <div className="mb-6 flex items-start justify-between gap-3">
         <div>
-          <p className="text-sm font-medium text-teal">Here&apos;s what I understood</p>
-          <p className="text-sm text-ink-2">Change anything, then plan.</p>
+          <p className="inline-flex items-center gap-1.5 rounded-full bg-teal-soft px-2.5 py-1 text-xs font-semibold text-teal">
+            <Sparkles className="size-3.5" aria-hidden /> Here&apos;s what I understood
+          </p>
+          <h2 className="mt-2 text-2xl font-bold">Check the details</h2>
+          <p className="text-sm text-ink-2">Change anything you like, then plan.</p>
         </div>
-        <button type="button" onClick={onCancel} className="rounded-full p-1.5 text-ink-3 hover:bg-white/5 hover:text-ink" aria-label="Start over">
-          <X className="size-4" />
+        <button type="button" onClick={onCancel} className="grid size-9 place-items-center rounded-full text-ink-3 transition hover:bg-surface-2 hover:text-ink" aria-label="Start over">
+          <X className="size-5" aria-hidden />
         </button>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
-        <Field icon={MapPin} label="Destination">
+        <label className="block sm:col-span-2">
+          <Label icon={MapPin}>Destination</Label>
           <input className={input} value={r.destination} onChange={(e) => set("destination", e.target.value)} required />
-        </Field>
-        <div className="grid grid-cols-2 gap-3">
-          <Field icon={CalendarDays} label="Start">
-            <input type="date" className={input} value={r.start_date} onChange={(e) => set("start_date", e.target.value)} required />
-          </Field>
-          <Field icon={CalendarDays} label="Days">
-            <input type="number" min={1} max={14} className={input} value={r.days}
-              onChange={(e) => set("days", Math.min(14, Math.max(1, Number(e.target.value) || 1)))} />
-          </Field>
+        </label>
+        <label className="block">
+          <Label icon={CalendarDays}>Start date</Label>
+          <input type="date" className={input} value={r.start_date} onChange={(e) => set("start_date", e.target.value)} required />
+        </label>
+        <div>
+          <Label icon={CalendarDays}>Days</Label>
+          <Stepper value={r.days} min={1} max={14} onChange={(n) => set("days", n)} label="days" />
         </div>
-        <div className="grid grid-cols-[1fr_auto] gap-3">
-          <Field icon={Coins} label="Total budget">
-            <input type="number" min={1} step={500} className={input} value={r.budget}
+        <div className="grid grid-cols-[1fr_92px] gap-3">
+          <label className="block">
+            <Label icon={Coins}>Total budget</Label>
+            <input type="number" inputMode="numeric" min={1} step={500} className={input} value={r.budget}
               onChange={(e) => set("budget", Math.max(1, Number(e.target.value) || 1))} />
-          </Field>
-          <Field icon={Coins} label="Currency">
-            <input className={`${input} w-20 uppercase`} maxLength={3} value={r.currency}
+          </label>
+          <label className="block">
+            <Label icon={Coins}>Currency</Label>
+            <input className={`${input} uppercase`} maxLength={3} value={r.currency}
               onChange={(e) => set("currency", e.target.value.toUpperCase())} />
-          </Field>
+          </label>
         </div>
-        <div className="grid grid-cols-[auto_1fr] gap-3">
-          <Field icon={Users} label="People">
-            <input type="number" min={1} max={20} className={`${input} w-20`} value={r.travelers}
-              onChange={(e) => set("travelers", Math.min(20, Math.max(1, Number(e.target.value) || 1)))} />
-          </Field>
-          <Field icon={Users} label="Trip type">
-            <select className={input} value={r.group_type} onChange={(e) => set("group_type", e.target.value as GroupType)}>
-              {GROUPS.map((g) => <option key={g} value={g}>{g[0].toUpperCase() + g.slice(1)}</option>)}
-            </select>
-          </Field>
+        <div>
+          <Label icon={Users}>Travellers</Label>
+          <Stepper value={r.travelers} min={1} max={20} onChange={(n) => set("travelers", n)} label="travellers" />
         </div>
       </div>
 
-      <div className="mt-4">
-        <span className="mb-1.5 flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-ink-3">
-          <Gauge className="size-3.5" aria-hidden /> Pace
-        </span>
+      <fieldset className="mt-5">
+        <legend className="contents"><Label icon={Users}>Who&apos;s going</Label></legend>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+          {GROUPS.map((g) => (
+            <button key={g.value} type="button" aria-pressed={r.group_type === g.value} onClick={() => set("group_type", g.value)}
+              className={`flex h-12 items-center justify-center gap-2 rounded-2xl border text-sm font-medium transition ${r.group_type === g.value
+                ? "border-accent bg-accent-soft text-ink" : "border-line bg-surface-2/40 text-ink-2 hover:border-line-strong"}`}>
+              <span aria-hidden>{g.emoji}</span> {g.label}
+            </button>
+          ))}
+        </div>
+      </fieldset>
+
+      <fieldset className="mt-5">
+        <legend className="contents"><Label icon={Gauge}>Pace</Label></legend>
         <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Pace">
           {PACES.map((p) => (
-            <button key={p.value} type="button" role="radio" aria-checked={r.pace === p.value}
-              onClick={() => set("pace", p.value)}
-              className={`rounded-xl border px-3 py-2 text-left transition ${r.pace === p.value
-                ? "border-accent/60 bg-accent/10 text-ink"
-                : "border-line bg-surface-2/50 text-ink-2 hover:border-white/20"}`}>
-              <span className="block text-sm font-medium">{p.label}</span>
+            <button key={p.value} type="button" role="radio" aria-checked={r.pace === p.value} onClick={() => set("pace", p.value)}
+              className={`rounded-2xl border px-3 py-2.5 text-left transition ${r.pace === p.value
+                ? "border-accent bg-accent-soft" : "border-line bg-surface-2/40 hover:border-line-strong"}`}>
+              <span className="block text-sm font-semibold">{p.label}</span>
               <span className="block text-xs text-ink-3">{p.hint}</span>
             </button>
           ))}
         </div>
-      </div>
+      </fieldset>
 
-      <div className="mt-4">
-        <span className="mb-1.5 flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-ink-3">
-          <Sparkles className="size-3.5" aria-hidden /> Interests
-        </span>
-        <div className="flex flex-wrap items-center gap-2">
+      <div className="mt-5">
+        <Label icon={Sparkles}>Interests</Label>
+        <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-line bg-surface-2/40 p-2">
           {r.interests.map((i) => (
-            <span key={i} className="inline-flex items-center gap-1 rounded-full border border-teal/30 bg-teal/10 px-3 py-1 text-sm text-teal">
+            <span key={i} className="inline-flex items-center gap-1 rounded-full bg-surface-1 px-3 py-1.5 text-sm font-medium shadow-card">
               {i}
-              <button type="button" aria-label={`Remove ${i}`} onClick={() => set("interests", r.interests.filter((x) => x !== i))}>
-                <X className="size-3" />
+              <button type="button" aria-label={`Remove ${i}`} className="text-ink-3 hover:text-danger"
+                onClick={() => set("interests", r.interests.filter((x) => x !== i))}>
+                <X className="size-3.5" aria-hidden />
               </button>
             </span>
           ))}
           <input
-            className="min-w-32 flex-1 rounded-full border border-dashed border-line bg-transparent px-3 py-1 text-sm outline-none focus:border-teal/50"
-            placeholder="+ add (e.g. street food)"
+            className="h-8 min-w-36 flex-1 bg-transparent px-2 text-sm outline-none placeholder:text-ink-3"
+            placeholder="Add an interest and press Enter"
             value={interest}
             onChange={(e) => setInterest(e.target.value)}
             onKeyDown={(e) => {
@@ -145,10 +168,16 @@ export default function TripForm({
         </div>
       </div>
 
-      <button type="submit"
-        className="mt-6 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-accent to-accent-strong px-6 py-3.5 text-base font-semibold text-[#1a1206] shadow-[0_10px_40px_-10px_rgb(245_177_76/0.6)] transition hover:brightness-110 active:scale-[0.99]">
-        <Sparkles className="size-5" aria-hidden /> Plan my trip
-      </button>
+      <div className="mt-7 flex flex-col-reverse gap-3 sm:flex-row">
+        <button type="button" onClick={onCancel}
+          className="flex h-[52px] items-center justify-center gap-2 rounded-full border border-line px-6 font-semibold text-ink-2 transition hover:bg-surface-2 hover:text-ink">
+          <ArrowLeft className="size-4" aria-hidden /> Back
+        </button>
+        <button type="submit"
+          className="flex h-[52px] flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#e2552b] to-[#c23a1b] px-6 text-base font-bold text-white shadow-[0_14px_30px_-12px_rgb(232_80_42/0.8)] transition hover:brightness-105 active:scale-[0.99]">
+          <Sparkles className="size-5" aria-hidden /> Plan my trip
+        </button>
+      </div>
     </form>
   );
 }

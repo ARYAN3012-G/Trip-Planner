@@ -20,6 +20,6 @@ out/
 
 # Training artifacts
 training/outputs/
-training/data/*.jsonl
+training/data/
 *.safetensors
 *.gguf

@@ -1,0 +1,9498 @@
+[
+ {
+  "id": "train-0000",
+  "split": "train",
+  "request": {
+   "destination": "Jaipur",
+   "start_date": "2027-01-16",
+   "days": 5,
+   "budget": 100000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "architecture"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0001",
+  "split": "train",
+  "request": {
+   "destination": "Udaipur",
+   "start_date": "2027-04-18",
+   "days": 3,
+   "budget": 31000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "adventure",
+    "food",
+    "cafes"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0002",
+  "split": "train",
+  "request": {
+   "destination": "Jodhpur",
+   "start_date": "2026-12-31",
+   "days": 3,
+   "budget": 18000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "museums"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0003",
+  "split": "train",
+  "request": {
+   "destination": "Jaisalmer",
+   "start_date": "2027-04-01",
+   "days": 3,
+   "budget": 11000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "history"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0004",
+  "split": "train",
+  "request": {
+   "destination": "Agra",
+   "start_date": "2027-03-23",
+   "days": 3,
+   "budget": 36000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "food",
+    "photography",
+    "history"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0005",
+  "split": "train",
+  "request": {
+   "destination": "Varanasi",
+   "start_date": "2027-06-28",
+   "days": 3,
+   "budget": 21000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "temples",
+    "shopping"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0006",
+  "split": "train",
+  "request": {
+   "destination": "Rishikesh",
+   "start_date": "2027-04-01",
+   "days": 6,
+   "budget": 55000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "wildlife",
+    "art",
+    "cafes"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0007",
+  "split": "train",
+  "request": {
+   "destination": "Manali",
+   "start_date": "2027-01-22",
+   "days": 5,
+   "budget": 160000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0008",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2026-12-22",
+   "days": 4,
+   "budget": 13000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "photography"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0009",
+  "split": "train",
+  "request": {
+   "destination": "Leh",
+   "start_date": "2027-03-30",
+   "days": 2,
+   "budget": 3900.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "temples",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0010",
+  "split": "train",
+  "request": {
+   "destination": "Amritsar",
+   "start_date": "2027-01-26",
+   "days": 2,
+   "budget": 78000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "wildlife"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0011",
+  "split": "train",
+  "request": {
+   "destination": "Delhi",
+   "start_date": "2027-02-09",
+   "days": 3,
+   "budget": 73000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "photography"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0012",
+  "split": "train",
+  "request": {
+   "destination": "Mumbai",
+   "start_date": "2027-03-17",
+   "days": 1,
+   "budget": 8800.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "temples"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0013",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-02-26",
+   "days": 6,
+   "budget": 38000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "cafes",
+    "architecture"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0014",
+  "split": "train",
+  "request": {
+   "destination": "Hampi",
+   "start_date": "2027-05-21",
+   "days": 3,
+   "budget": 25000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0015",
+  "split": "train",
+  "request": {
+   "destination": "Mysuru",
+   "start_date": "2027-05-06",
+   "days": 6,
+   "budget": 76000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "wildlife",
+    "temples",
+    "cafes"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0016",
+  "split": "train",
+  "request": {
+   "destination": "Bengaluru",
+   "start_date": "2027-04-16",
+   "days": 3,
+   "budget": 74000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "photography"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0017",
+  "split": "train",
+  "request": {
+   "destination": "Coorg",
+   "start_date": "2027-02-01",
+   "days": 2,
+   "budget": 11000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "wildlife",
+    "architecture"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0018",
+  "split": "train",
+  "request": {
+   "destination": "Ooty",
+   "start_date": "2027-06-12",
+   "days": 4,
+   "budget": 27000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "architecture"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0019",
+  "split": "train",
+  "request": {
+   "destination": "Munnar",
+   "start_date": "2027-06-22",
+   "days": 3,
+   "budget": 68000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "history"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0020",
+  "split": "train",
+  "request": {
+   "destination": "Alappuzha",
+   "start_date": "2027-06-28",
+   "days": 1,
+   "budget": 50000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "shopping",
+    "architecture",
+    "temples"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0021",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2027-03-08",
+   "days": 6,
+   "budget": 200000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "nature",
+    "temples"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0022",
+  "split": "train",
+  "request": {
+   "destination": "Puducherry",
+   "start_date": "2027-01-25",
+   "days": 6,
+   "budget": 93000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "food"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0023",
+  "split": "train",
+  "request": {
+   "destination": "Chennai",
+   "start_date": "2027-05-05",
+   "days": 4,
+   "budget": 14000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "temples"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0024",
+  "split": "train",
+  "request": {
+   "destination": "Madurai",
+   "start_date": "2027-01-13",
+   "days": 2,
+   "budget": 8900.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "shopping",
+    "art",
+    "beaches"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0025",
+  "split": "train",
+  "request": {
+   "destination": "Hyderabad",
+   "start_date": "2027-01-09",
+   "days": 5,
+   "budget": 80000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "cafes"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0026",
+  "split": "train",
+  "request": {
+   "destination": "Kolkata",
+   "start_date": "2027-05-07",
+   "days": 3,
+   "budget": 24000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "photography",
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0027",
+  "split": "train",
+  "request": {
+   "destination": "Darjeeling",
+   "start_date": "2027-05-10",
+   "days": 3,
+   "budget": 38000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "history",
+    "photography",
+    "hiking"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0028",
+  "split": "train",
+  "request": {
+   "destination": "Gangtok",
+   "start_date": "2027-01-23",
+   "days": 3,
+   "budget": 20000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "history",
+    "photography"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0029",
+  "split": "train",
+  "request": {
+   "destination": "Shillong",
+   "start_date": "2027-01-04",
+   "days": 6,
+   "budget": 18000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0030",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-05-05",
+   "days": 1,
+   "budget": 24000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "photography"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0031",
+  "split": "train",
+  "request": {
+   "destination": "Khajuraho",
+   "start_date": "2026-12-17",
+   "days": 4,
+   "budget": 4300.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0032",
+  "split": "train",
+  "request": {
+   "destination": "Aurangabad",
+   "start_date": "2027-06-06",
+   "days": 4,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "cafes",
+    "wildlife"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0033",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-01-17",
+   "days": 3,
+   "budget": 27000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0034",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-01-28",
+   "days": 2,
+   "budget": 4600.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "adventure"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0035",
+  "split": "train",
+  "request": {
+   "destination": "Port Blair",
+   "start_date": "2027-04-12",
+   "days": 2,
+   "budget": 11000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "wildlife",
+    "photography"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0036",
+  "split": "train",
+  "request": {
+   "destination": "Ahmedabad",
+   "start_date": "2027-05-24",
+   "days": 3,
+   "budget": 42000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "adventure",
+    "shopping"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0037",
+  "split": "train",
+  "request": {
+   "destination": "Bhuj",
+   "start_date": "2027-06-24",
+   "days": 3,
+   "budget": 160000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0038",
+  "split": "train",
+  "request": {
+   "destination": "Dharamshala",
+   "start_date": "2027-04-17",
+   "days": 3,
+   "budget": 22000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "food",
+    "adventure"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0039",
+  "split": "train",
+  "request": {
+   "destination": "Nainital",
+   "start_date": "2027-03-06",
+   "days": 4,
+   "budget": 8000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "wildlife",
+    "history",
+    "architecture"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0040",
+  "split": "train",
+  "request": {
+   "destination": "Bangkok",
+   "start_date": "2027-02-12",
+   "days": 2,
+   "budget": 26000.0,
+   "currency": "THB",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "museums"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0041",
+  "split": "train",
+  "request": {
+   "destination": "Chiang Mai",
+   "start_date": "2027-02-27",
+   "days": 2,
+   "budget": 3600.0,
+   "currency": "THB",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "hiking",
+    "nightlife"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0042",
+  "split": "train",
+  "request": {
+   "destination": "Phuket",
+   "start_date": "2027-05-16",
+   "days": 3,
+   "budget": 9500.0,
+   "currency": "THB",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "hiking",
+    "beaches",
+    "architecture"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0043",
+  "split": "train",
+  "request": {
+   "destination": "Ubud, Bali",
+   "start_date": "2027-01-22",
+   "days": 1,
+   "budget": 12000000.0,
+   "currency": "IDR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "beaches"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0044",
+  "split": "train",
+  "request": {
+   "destination": "Singapore",
+   "start_date": "2027-04-03",
+   "days": 2,
+   "budget": 2100.0,
+   "currency": "SGD",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "photography"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0045",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2027-01-11",
+   "days": 2,
+   "budget": 570.0,
+   "currency": "MYR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "nightlife",
+    "temples"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0046",
+  "split": "train",
+  "request": {
+   "destination": "Hanoi",
+   "start_date": "2027-06-05",
+   "days": 3,
+   "budget": 5000000.0,
+   "currency": "VND",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0047",
+  "split": "train",
+  "request": {
+   "destination": "Ho Chi Minh City",
+   "start_date": "2027-04-16",
+   "days": 5,
+   "budget": 18000000.0,
+   "currency": "VND",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0048",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2026-12-23",
+   "days": 3,
+   "budget": 120000.0,
+   "currency": "JPY",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "nightlife"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0049",
+  "split": "train",
+  "request": {
+   "destination": "Kyoto",
+   "start_date": "2027-03-08",
+   "days": 1,
+   "budget": 100000.0,
+   "currency": "JPY",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "art",
+    "hiking"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0050",
+  "split": "train",
+  "request": {
+   "destination": "Seoul",
+   "start_date": "2027-06-04",
+   "days": 4,
+   "budget": 580000.0,
+   "currency": "KRW",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "history",
+    "beaches"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0051",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-04-24",
+   "days": 2,
+   "budget": 5700.0,
+   "currency": "AED",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "wildlife"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0052",
+  "split": "train",
+  "request": {
+   "destination": "Istanbul",
+   "start_date": "2027-06-28",
+   "days": 3,
+   "budget": 330.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "architecture",
+    "adventure",
+    "photography"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0053",
+  "split": "train",
+  "request": {
+   "destination": "Paris",
+   "start_date": "2027-04-30",
+   "days": 2,
+   "budget": 440.0,
+   "currency": "EUR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "adventure",
+    "cafes"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0054",
+  "split": "train",
+  "request": {
+   "destination": "Rome",
+   "start_date": "2027-02-01",
+   "days": 4,
+   "budget": 2800.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "temples"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0055",
+  "split": "train",
+  "request": {
+   "destination": "Barcelona",
+   "start_date": "2027-02-17",
+   "days": 3,
+   "budget": 900.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "cafes"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0056",
+  "split": "train",
+  "request": {
+   "destination": "Amsterdam",
+   "start_date": "2027-01-08",
+   "days": 5,
+   "budget": 1500.0,
+   "currency": "EUR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0057",
+  "split": "train",
+  "request": {
+   "destination": "Prague",
+   "start_date": "2027-03-03",
+   "days": 6,
+   "budget": 660.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "museums",
+    "temples"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0058",
+  "split": "train",
+  "request": {
+   "destination": "London",
+   "start_date": "2027-04-03",
+   "days": 6,
+   "budget": 4200.0,
+   "currency": "GBP",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "wildlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0059",
+  "split": "train",
+  "request": {
+   "destination": "Lisbon",
+   "start_date": "2027-06-20",
+   "days": 6,
+   "budget": 1200.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "food"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0060",
+  "split": "train",
+  "request": {
+   "destination": "Kathmandu",
+   "start_date": "2027-05-17",
+   "days": 4,
+   "budget": 28000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "wildlife",
+    "architecture",
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0061",
+  "split": "train",
+  "request": {
+   "destination": "Colombo",
+   "start_date": "2026-12-20",
+   "days": 3,
+   "budget": 46000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "nature"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0062",
+  "split": "train",
+  "request": {
+   "destination": "Malé",
+   "start_date": "2027-05-05",
+   "days": 3,
+   "budget": 1900.0,
+   "currency": "USD",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "architecture"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0063",
+  "split": "train",
+  "request": {
+   "destination": "New York City",
+   "start_date": "2027-05-26",
+   "days": 3,
+   "budget": 4300.0,
+   "currency": "USD",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "beaches",
+    "adventure",
+    "history"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0064",
+  "split": "train",
+  "request": {
+   "destination": "Sydney",
+   "start_date": "2026-12-28",
+   "days": 2,
+   "budget": 680.0,
+   "currency": "AUD",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "wildlife"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0065",
+  "split": "train",
+  "request": {
+   "destination": "Amritsar",
+   "start_date": "2027-04-12",
+   "days": 6,
+   "budget": 72000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "architecture"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0066",
+  "split": "train",
+  "request": {
+   "destination": "Barcelona",
+   "start_date": "2027-06-24",
+   "days": 3,
+   "budget": 2500.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "history",
+    "cafes"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0067",
+  "split": "train",
+  "request": {
+   "destination": "Kathmandu",
+   "start_date": "2027-03-12",
+   "days": 5,
+   "budget": 18000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0068",
+  "split": "train",
+  "request": {
+   "destination": "Colombo",
+   "start_date": "2027-06-20",
+   "days": 6,
+   "budget": 22000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "markets"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0069",
+  "split": "train",
+  "request": {
+   "destination": "Kyoto",
+   "start_date": "2027-06-07",
+   "days": 4,
+   "budget": 710000.0,
+   "currency": "JPY",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "wildlife",
+    "adventure"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0070",
+  "split": "train",
+  "request": {
+   "destination": "Seoul",
+   "start_date": "2027-04-19",
+   "days": 4,
+   "budget": 1200000.0,
+   "currency": "KRW",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "hiking",
+    "museums"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0071",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-05-18",
+   "days": 1,
+   "budget": 3600.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0072",
+  "split": "train",
+  "request": {
+   "destination": "Jodhpur",
+   "start_date": "2027-05-13",
+   "days": 4,
+   "budget": 170000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "food",
+    "cafes",
+    "nightlife"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0073",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-05-04",
+   "days": 3,
+   "budget": 27000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0074",
+  "split": "train",
+  "request": {
+   "destination": "Hanoi",
+   "start_date": "2027-01-25",
+   "days": 2,
+   "budget": 13000000.0,
+   "currency": "VND",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "wildlife",
+    "adventure",
+    "food"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0075",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-02-19",
+   "days": 1,
+   "budget": 43000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "art"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0076",
+  "split": "train",
+  "request": {
+   "destination": "Jodhpur",
+   "start_date": "2027-03-26",
+   "days": 3,
+   "budget": 98000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "nightlife",
+    "hiking",
+    "temples"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0077",
+  "split": "train",
+  "request": {
+   "destination": "Barcelona",
+   "start_date": "2026-12-28",
+   "days": 4,
+   "budget": 5600.0,
+   "currency": "EUR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "temples",
+    "photography"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0078",
+  "split": "train",
+  "request": {
+   "destination": "Amsterdam",
+   "start_date": "2027-04-05",
+   "days": 4,
+   "budget": 2600.0,
+   "currency": "EUR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0079",
+  "split": "train",
+  "request": {
+   "destination": "Seoul",
+   "start_date": "2027-01-20",
+   "days": 6,
+   "budget": 3000000.0,
+   "currency": "KRW",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "temples",
+    "adventure"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0080",
+  "split": "train",
+  "request": {
+   "destination": "Bangkok",
+   "start_date": "2027-01-29",
+   "days": 4,
+   "budget": 18000.0,
+   "currency": "THB",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "nature"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0081",
+  "split": "train",
+  "request": {
+   "destination": "Udaipur",
+   "start_date": "2027-02-21",
+   "days": 4,
+   "budget": 68000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "adventure",
+    "art",
+    "temples"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0082",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2026-12-29",
+   "days": 3,
+   "budget": 91000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "wildlife",
+    "architecture",
+    "food"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0083",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-02-08",
+   "days": 2,
+   "budget": 73000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "markets",
+    "architecture",
+    "photography"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0084",
+  "split": "train",
+  "request": {
+   "destination": "Udaipur",
+   "start_date": "2026-12-17",
+   "days": 2,
+   "budget": 57000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "markets"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0085",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-03-11",
+   "days": 3,
+   "budget": 64000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "adventure",
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0086",
+  "split": "train",
+  "request": {
+   "destination": "Bhuj",
+   "start_date": "2027-06-24",
+   "days": 5,
+   "budget": 21000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "museums"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0087",
+  "split": "train",
+  "request": {
+   "destination": "Rishikesh",
+   "start_date": "2027-03-22",
+   "days": 4,
+   "budget": 140000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "wildlife",
+    "nature"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0088",
+  "split": "train",
+  "request": {
+   "destination": "Khajuraho",
+   "start_date": "2026-12-30",
+   "days": 2,
+   "budget": 75000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "markets",
+    "wildlife"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0089",
+  "split": "train",
+  "request": {
+   "destination": "Hanoi",
+   "start_date": "2027-01-02",
+   "days": 5,
+   "budget": 2600000.0,
+   "currency": "VND",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "temples",
+    "architecture"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0090",
+  "split": "train",
+  "request": {
+   "destination": "Hyderabad",
+   "start_date": "2027-04-07",
+   "days": 6,
+   "budget": 270000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0091",
+  "split": "train",
+  "request": {
+   "destination": "Amritsar",
+   "start_date": "2027-04-25",
+   "days": 4,
+   "budget": 9800.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "adventure",
+    "cafes"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0092",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2026-12-17",
+   "days": 3,
+   "budget": 11000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "adventure",
+    "wildlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0093",
+  "split": "train",
+  "request": {
+   "destination": "Darjeeling",
+   "start_date": "2027-02-25",
+   "days": 1,
+   "budget": 26000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "cafes"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0094",
+  "split": "train",
+  "request": {
+   "destination": "Jaisalmer",
+   "start_date": "2027-05-01",
+   "days": 2,
+   "budget": 7700.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "art",
+    "architecture"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0095",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2027-03-27",
+   "days": 1,
+   "budget": 790.0,
+   "currency": "MYR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0096",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-05-01",
+   "days": 5,
+   "budget": 9000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "temples",
+    "adventure"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0097",
+  "split": "train",
+  "request": {
+   "destination": "Jaisalmer",
+   "start_date": "2027-06-07",
+   "days": 3,
+   "budget": 37000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "markets",
+    "hiking",
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0098",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-04-21",
+   "days": 4,
+   "budget": 37000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "food"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0099",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2026-12-22",
+   "days": 6,
+   "budget": 610000.0,
+   "currency": "JPY",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "photography",
+    "food"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0100",
+  "split": "train",
+  "request": {
+   "destination": "Coorg",
+   "start_date": "2027-02-10",
+   "days": 3,
+   "budget": 17000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "museums"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0101",
+  "split": "train",
+  "request": {
+   "destination": "Phuket",
+   "start_date": "2027-06-18",
+   "days": 4,
+   "budget": 110000.0,
+   "currency": "THB",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "architecture",
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0102",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-05-18",
+   "days": 4,
+   "budget": 30000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "wildlife"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0103",
+  "split": "train",
+  "request": {
+   "destination": "Jodhpur",
+   "start_date": "2027-02-02",
+   "days": 3,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "art"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0104",
+  "split": "train",
+  "request": {
+   "destination": "Sydney",
+   "start_date": "2027-04-23",
+   "days": 2,
+   "budget": 1400.0,
+   "currency": "AUD",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "beaches",
+    "nightlife",
+    "history"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0105",
+  "split": "train",
+  "request": {
+   "destination": "Munnar",
+   "start_date": "2027-01-31",
+   "days": 1,
+   "budget": 13000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "wildlife",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0106",
+  "split": "train",
+  "request": {
+   "destination": "Malé",
+   "start_date": "2027-05-02",
+   "days": 4,
+   "budget": 530.0,
+   "currency": "USD",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "photography"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0107",
+  "split": "train",
+  "request": {
+   "destination": "Port Blair",
+   "start_date": "2027-04-18",
+   "days": 4,
+   "budget": 23000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0108",
+  "split": "train",
+  "request": {
+   "destination": "Prague",
+   "start_date": "2027-02-18",
+   "days": 1,
+   "budget": 1100.0,
+   "currency": "EUR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0109",
+  "split": "train",
+  "request": {
+   "destination": "Kyoto",
+   "start_date": "2027-01-02",
+   "days": 4,
+   "budget": 65000.0,
+   "currency": "JPY",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "museums"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0110",
+  "split": "train",
+  "request": {
+   "destination": "Jodhpur",
+   "start_date": "2027-05-01",
+   "days": 3,
+   "budget": 72000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "photography",
+    "hiking"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0111",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-04-01",
+   "days": 3,
+   "budget": 8400.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "museums"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0112",
+  "split": "train",
+  "request": {
+   "destination": "Barcelona",
+   "start_date": "2027-01-08",
+   "days": 3,
+   "budget": 4200.0,
+   "currency": "EUR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0113",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-04-24",
+   "days": 3,
+   "budget": 100000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "markets"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0114",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-02-09",
+   "days": 5,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "hiking",
+    "beaches"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0115",
+  "split": "train",
+  "request": {
+   "destination": "Chennai",
+   "start_date": "2027-02-26",
+   "days": 5,
+   "budget": 26000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "architecture",
+    "nightlife",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0116",
+  "split": "train",
+  "request": {
+   "destination": "Coorg",
+   "start_date": "2027-01-03",
+   "days": 2,
+   "budget": 50000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "temples",
+    "nature"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0117",
+  "split": "train",
+  "request": {
+   "destination": "Mumbai",
+   "start_date": "2026-12-31",
+   "days": 4,
+   "budget": 11000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "cafes",
+    "hiking"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0118",
+  "split": "train",
+  "request": {
+   "destination": "Paris",
+   "start_date": "2027-03-05",
+   "days": 2,
+   "budget": 230.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0119",
+  "split": "train",
+  "request": {
+   "destination": "Khajuraho",
+   "start_date": "2027-03-05",
+   "days": 2,
+   "budget": 67000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "food",
+    "wildlife"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0120",
+  "split": "train",
+  "request": {
+   "destination": "Varanasi",
+   "start_date": "2027-01-16",
+   "days": 3,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0121",
+  "split": "train",
+  "request": {
+   "destination": "Ahmedabad",
+   "start_date": "2027-03-03",
+   "days": 3,
+   "budget": 13000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "hiking",
+    "architecture"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0122",
+  "split": "train",
+  "request": {
+   "destination": "Amsterdam",
+   "start_date": "2027-04-10",
+   "days": 2,
+   "budget": 290.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "markets",
+    "art",
+    "cafes"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0123",
+  "split": "train",
+  "request": {
+   "destination": "Malé",
+   "start_date": "2027-01-21",
+   "days": 4,
+   "budget": 11000.0,
+   "currency": "USD",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "nature",
+    "nightlife"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0124",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-01-20",
+   "days": 3,
+   "budget": 3500.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "art"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0125",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-04-01",
+   "days": 5,
+   "budget": 29000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "wildlife",
+    "hiking"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0126",
+  "split": "train",
+  "request": {
+   "destination": "Mysuru",
+   "start_date": "2027-04-29",
+   "days": 3,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "hiking",
+    "nightlife"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0127",
+  "split": "train",
+  "request": {
+   "destination": "Nainital",
+   "start_date": "2027-01-06",
+   "days": 1,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "photography"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0128",
+  "split": "train",
+  "request": {
+   "destination": "Chennai",
+   "start_date": "2027-05-11",
+   "days": 4,
+   "budget": 10000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "nature",
+    "hiking",
+    "nightlife"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0129",
+  "split": "train",
+  "request": {
+   "destination": "Hanoi",
+   "start_date": "2027-06-17",
+   "days": 2,
+   "budget": 7200000.0,
+   "currency": "VND",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "art"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0130",
+  "split": "train",
+  "request": {
+   "destination": "Chennai",
+   "start_date": "2027-06-07",
+   "days": 3,
+   "budget": 14000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "food"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0131",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-01-23",
+   "days": 3,
+   "budget": 2600.0,
+   "currency": "AED",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0132",
+  "split": "train",
+  "request": {
+   "destination": "Delhi",
+   "start_date": "2027-06-10",
+   "days": 1,
+   "budget": 41000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "history"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0133",
+  "split": "train",
+  "request": {
+   "destination": "London",
+   "start_date": "2027-04-21",
+   "days": 1,
+   "budget": 610.0,
+   "currency": "GBP",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "history"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0134",
+  "split": "train",
+  "request": {
+   "destination": "Darjeeling",
+   "start_date": "2027-05-02",
+   "days": 3,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "adventure",
+    "markets",
+    "cafes"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0135",
+  "split": "train",
+  "request": {
+   "destination": "Amritsar",
+   "start_date": "2027-05-07",
+   "days": 3,
+   "budget": 30000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "markets",
+    "shopping",
+    "adventure"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0136",
+  "split": "train",
+  "request": {
+   "destination": "Seoul",
+   "start_date": "2027-06-18",
+   "days": 2,
+   "budget": 2900000.0,
+   "currency": "KRW",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0137",
+  "split": "train",
+  "request": {
+   "destination": "Gangtok",
+   "start_date": "2027-06-02",
+   "days": 5,
+   "budget": 72000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "architecture",
+    "food"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0138",
+  "split": "train",
+  "request": {
+   "destination": "Rishikesh",
+   "start_date": "2027-06-07",
+   "days": 2,
+   "budget": 16000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "architecture",
+    "adventure",
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0139",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-01-04",
+   "days": 3,
+   "budget": 6400.0,
+   "currency": "AED",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "cafes",
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0140",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-01-19",
+   "days": 2,
+   "budget": 4800.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "architecture",
+    "museums",
+    "beaches"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0141",
+  "split": "train",
+  "request": {
+   "destination": "Ho Chi Minh City",
+   "start_date": "2027-05-16",
+   "days": 3,
+   "budget": 13000000.0,
+   "currency": "VND",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "hiking",
+    "shopping"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0142",
+  "split": "train",
+  "request": {
+   "destination": "Udaipur",
+   "start_date": "2026-12-19",
+   "days": 2,
+   "budget": 48000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "art",
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0143",
+  "split": "train",
+  "request": {
+   "destination": "Varanasi",
+   "start_date": "2026-12-29",
+   "days": 2,
+   "budget": 100000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0144",
+  "split": "train",
+  "request": {
+   "destination": "Bhuj",
+   "start_date": "2027-03-23",
+   "days": 1,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "history",
+    "nightlife",
+    "art"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0145",
+  "split": "train",
+  "request": {
+   "destination": "Leh",
+   "start_date": "2027-02-19",
+   "days": 2,
+   "budget": 27000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "beaches"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0146",
+  "split": "train",
+  "request": {
+   "destination": "Nainital",
+   "start_date": "2027-01-01",
+   "days": 2,
+   "budget": 14000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "art",
+    "nightlife",
+    "food"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0147",
+  "split": "train",
+  "request": {
+   "destination": "Hanoi",
+   "start_date": "2027-02-01",
+   "days": 2,
+   "budget": 7000000.0,
+   "currency": "VND",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0148",
+  "split": "train",
+  "request": {
+   "destination": "Bhuj",
+   "start_date": "2027-06-22",
+   "days": 4,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife",
+    "art"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0149",
+  "split": "train",
+  "request": {
+   "destination": "Aurangabad",
+   "start_date": "2027-01-24",
+   "days": 6,
+   "budget": 370000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "adventure",
+    "nature"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0150",
+  "split": "train",
+  "request": {
+   "destination": "Barcelona",
+   "start_date": "2027-05-10",
+   "days": 4,
+   "budget": 1300.0,
+   "currency": "EUR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "adventure"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0151",
+  "split": "train",
+  "request": {
+   "destination": "Malé",
+   "start_date": "2027-04-30",
+   "days": 2,
+   "budget": 880.0,
+   "currency": "USD",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "architecture",
+    "adventure"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0152",
+  "split": "train",
+  "request": {
+   "destination": "Shillong",
+   "start_date": "2026-12-30",
+   "days": 1,
+   "budget": 3800.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "nature",
+    "hiking"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0153",
+  "split": "train",
+  "request": {
+   "destination": "Delhi",
+   "start_date": "2026-12-19",
+   "days": 1,
+   "budget": 3900.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "cafes",
+    "nature"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0154",
+  "split": "train",
+  "request": {
+   "destination": "Rishikesh",
+   "start_date": "2027-02-12",
+   "days": 6,
+   "budget": 20000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0155",
+  "split": "train",
+  "request": {
+   "destination": "Sydney",
+   "start_date": "2026-12-17",
+   "days": 3,
+   "budget": 7000.0,
+   "currency": "AUD",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "museums"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0156",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-02-13",
+   "days": 3,
+   "budget": 7100.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0157",
+  "split": "train",
+  "request": {
+   "destination": "Mumbai",
+   "start_date": "2027-05-05",
+   "days": 3,
+   "budget": 33000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "hiking",
+    "adventure",
+    "history"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0158",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2027-05-27",
+   "days": 1,
+   "budget": 27000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "photography"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0159",
+  "split": "train",
+  "request": {
+   "destination": "Ho Chi Minh City",
+   "start_date": "2027-03-18",
+   "days": 5,
+   "budget": 110000000.0,
+   "currency": "VND",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "adventure"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0160",
+  "split": "train",
+  "request": {
+   "destination": "Bhuj",
+   "start_date": "2027-01-15",
+   "days": 6,
+   "budget": 170000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "nature",
+    "museums",
+    "history"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0161",
+  "split": "train",
+  "request": {
+   "destination": "London",
+   "start_date": "2027-01-04",
+   "days": 3,
+   "budget": 4000.0,
+   "currency": "GBP",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "art"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0162",
+  "split": "train",
+  "request": {
+   "destination": "Singapore",
+   "start_date": "2027-01-13",
+   "days": 6,
+   "budget": 750.0,
+   "currency": "SGD",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "adventure",
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0163",
+  "split": "train",
+  "request": {
+   "destination": "Chiang Mai",
+   "start_date": "2027-02-15",
+   "days": 1,
+   "budget": 3400.0,
+   "currency": "THB",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "shopping",
+    "photography"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0164",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2027-05-07",
+   "days": 6,
+   "budget": 1900.0,
+   "currency": "MYR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0165",
+  "split": "train",
+  "request": {
+   "destination": "Rishikesh",
+   "start_date": "2027-02-24",
+   "days": 3,
+   "budget": 79000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "cafes"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0166",
+  "split": "train",
+  "request": {
+   "destination": "Shillong",
+   "start_date": "2027-04-25",
+   "days": 3,
+   "budget": 30000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "nature"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0167",
+  "split": "train",
+  "request": {
+   "destination": "Dharamshala",
+   "start_date": "2027-04-27",
+   "days": 2,
+   "budget": 44000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "temples",
+    "adventure"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0168",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-01-27",
+   "days": 2,
+   "budget": 79000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "wildlife",
+    "temples"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0169",
+  "split": "train",
+  "request": {
+   "destination": "Hyderabad",
+   "start_date": "2027-02-10",
+   "days": 1,
+   "budget": 27000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "hiking",
+    "history"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0170",
+  "split": "train",
+  "request": {
+   "destination": "Lisbon",
+   "start_date": "2027-02-14",
+   "days": 1,
+   "budget": 850.0,
+   "currency": "EUR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "food",
+    "photography"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0171",
+  "split": "train",
+  "request": {
+   "destination": "Bangkok",
+   "start_date": "2027-03-20",
+   "days": 4,
+   "budget": 45000.0,
+   "currency": "THB",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "beaches",
+    "photography",
+    "museums"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0172",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-06-04",
+   "days": 5,
+   "budget": 34000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "beaches"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0173",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-03-09",
+   "days": 4,
+   "budget": 6500.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "food",
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0174",
+  "split": "train",
+  "request": {
+   "destination": "New York City",
+   "start_date": "2027-06-21",
+   "days": 3,
+   "budget": 4200.0,
+   "currency": "USD",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "cafes",
+    "adventure"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0175",
+  "split": "train",
+  "request": {
+   "destination": "Gangtok",
+   "start_date": "2027-06-10",
+   "days": 4,
+   "budget": 7900.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "art",
+    "adventure",
+    "nature"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0176",
+  "split": "train",
+  "request": {
+   "destination": "London",
+   "start_date": "2027-01-22",
+   "days": 2,
+   "budget": 1300.0,
+   "currency": "GBP",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "adventure"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0177",
+  "split": "train",
+  "request": {
+   "destination": "Delhi",
+   "start_date": "2027-04-09",
+   "days": 3,
+   "budget": 17000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "hiking",
+    "wildlife"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0178",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-04-16",
+   "days": 2,
+   "budget": 3200.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "shopping",
+    "museums",
+    "nightlife"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0179",
+  "split": "train",
+  "request": {
+   "destination": "Phuket",
+   "start_date": "2027-03-08",
+   "days": 6,
+   "budget": 45000.0,
+   "currency": "THB",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "food",
+    "nightlife",
+    "wildlife"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0180",
+  "split": "train",
+  "request": {
+   "destination": "Agra",
+   "start_date": "2027-06-27",
+   "days": 3,
+   "budget": 45000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "cafes"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0181",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-05-10",
+   "days": 4,
+   "budget": 75000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "wildlife"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0182",
+  "split": "train",
+  "request": {
+   "destination": "Shillong",
+   "start_date": "2027-04-20",
+   "days": 4,
+   "budget": 29000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "temples"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0183",
+  "split": "train",
+  "request": {
+   "destination": "Dharamshala",
+   "start_date": "2027-03-15",
+   "days": 2,
+   "budget": 29000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0184",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-03-18",
+   "days": 3,
+   "budget": 300000.0,
+   "currency": "JPY",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "shopping",
+    "hiking"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0185",
+  "split": "train",
+  "request": {
+   "destination": "Kyoto",
+   "start_date": "2027-04-24",
+   "days": 5,
+   "budget": 150000.0,
+   "currency": "JPY",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "beaches",
+    "food",
+    "shopping"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0186",
+  "split": "train",
+  "request": {
+   "destination": "Amsterdam",
+   "start_date": "2026-12-29",
+   "days": 4,
+   "budget": 1800.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "photography"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0187",
+  "split": "train",
+  "request": {
+   "destination": "Agra",
+   "start_date": "2027-01-23",
+   "days": 1,
+   "budget": 7500.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "nature"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0188",
+  "split": "train",
+  "request": {
+   "destination": "Hampi",
+   "start_date": "2027-04-06",
+   "days": 3,
+   "budget": 36000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "architecture"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0189",
+  "split": "train",
+  "request": {
+   "destination": "London",
+   "start_date": "2027-05-01",
+   "days": 3,
+   "budget": 2800.0,
+   "currency": "GBP",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "beaches"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0190",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2027-06-26",
+   "days": 3,
+   "budget": 17000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "wildlife"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0191",
+  "split": "train",
+  "request": {
+   "destination": "Kyoto",
+   "start_date": "2027-06-27",
+   "days": 2,
+   "budget": 29000.0,
+   "currency": "JPY",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "shopping",
+    "beaches"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0192",
+  "split": "train",
+  "request": {
+   "destination": "Varanasi",
+   "start_date": "2027-01-06",
+   "days": 4,
+   "budget": 6100.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "architecture",
+    "museums",
+    "beaches"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0193",
+  "split": "train",
+  "request": {
+   "destination": "Bangkok",
+   "start_date": "2027-01-25",
+   "days": 3,
+   "budget": 9200.0,
+   "currency": "THB",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0194",
+  "split": "train",
+  "request": {
+   "destination": "Gangtok",
+   "start_date": "2027-05-23",
+   "days": 1,
+   "budget": 2500.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "nature",
+    "nightlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0195",
+  "split": "train",
+  "request": {
+   "destination": "Gangtok",
+   "start_date": "2027-03-24",
+   "days": 3,
+   "budget": 260000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "art",
+    "wildlife",
+    "temples"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0196",
+  "split": "train",
+  "request": {
+   "destination": "Agra",
+   "start_date": "2027-03-18",
+   "days": 2,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "adventure"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0197",
+  "split": "train",
+  "request": {
+   "destination": "Madurai",
+   "start_date": "2027-01-29",
+   "days": 2,
+   "budget": 7000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "architecture",
+    "food"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0198",
+  "split": "train",
+  "request": {
+   "destination": "Phuket",
+   "start_date": "2027-04-24",
+   "days": 6,
+   "budget": 70000.0,
+   "currency": "THB",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0199",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-03-06",
+   "days": 4,
+   "budget": 29000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "photography"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0200",
+  "split": "train",
+  "request": {
+   "destination": "Sydney",
+   "start_date": "2027-03-14",
+   "days": 3,
+   "budget": 2100.0,
+   "currency": "AUD",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "nature"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0201",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-01-18",
+   "days": 6,
+   "budget": 18000.0,
+   "currency": "AED",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "food",
+    "wildlife",
+    "art"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0202",
+  "split": "train",
+  "request": {
+   "destination": "Prague",
+   "start_date": "2027-05-05",
+   "days": 2,
+   "budget": 1800.0,
+   "currency": "EUR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "art"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0203",
+  "split": "train",
+  "request": {
+   "destination": "Jaipur",
+   "start_date": "2027-06-19",
+   "days": 5,
+   "budget": 13000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0204",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2026-12-20",
+   "days": 4,
+   "budget": 640.0,
+   "currency": "MYR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "art"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0205",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2027-06-03",
+   "days": 2,
+   "budget": 6500.0,
+   "currency": "MYR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "cafes"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0206",
+  "split": "train",
+  "request": {
+   "destination": "Gangtok",
+   "start_date": "2027-06-01",
+   "days": 4,
+   "budget": 25000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "beaches",
+    "cafes"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0207",
+  "split": "train",
+  "request": {
+   "destination": "Prague",
+   "start_date": "2027-06-07",
+   "days": 3,
+   "budget": 390.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "architecture",
+    "food"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0208",
+  "split": "train",
+  "request": {
+   "destination": "Darjeeling",
+   "start_date": "2026-12-20",
+   "days": 4,
+   "budget": 230000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "food"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0209",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-06-19",
+   "days": 6,
+   "budget": 3900.0,
+   "currency": "AED",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "food",
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0210",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-05-17",
+   "days": 2,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "beaches",
+    "food"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0211",
+  "split": "train",
+  "request": {
+   "destination": "Barcelona",
+   "start_date": "2027-03-13",
+   "days": 3,
+   "budget": 1600.0,
+   "currency": "EUR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "shopping",
+    "markets"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0212",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-06-26",
+   "days": 4,
+   "budget": 68000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0213",
+  "split": "train",
+  "request": {
+   "destination": "Ooty",
+   "start_date": "2027-05-08",
+   "days": 4,
+   "budget": 34000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "food",
+    "museums"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0214",
+  "split": "train",
+  "request": {
+   "destination": "Ubud, Bali",
+   "start_date": "2027-06-14",
+   "days": 6,
+   "budget": 21000000.0,
+   "currency": "IDR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "history",
+    "museums"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0215",
+  "split": "train",
+  "request": {
+   "destination": "Puducherry",
+   "start_date": "2027-01-25",
+   "days": 3,
+   "budget": 130000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "shopping"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0216",
+  "split": "train",
+  "request": {
+   "destination": "Hanoi",
+   "start_date": "2027-01-10",
+   "days": 5,
+   "budget": 14000000.0,
+   "currency": "VND",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "museums"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0217",
+  "split": "train",
+  "request": {
+   "destination": "Puducherry",
+   "start_date": "2027-05-21",
+   "days": 5,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "shopping",
+    "architecture"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0218",
+  "split": "train",
+  "request": {
+   "destination": "Bangkok",
+   "start_date": "2027-02-17",
+   "days": 6,
+   "budget": 11000.0,
+   "currency": "THB",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0219",
+  "split": "train",
+  "request": {
+   "destination": "Bengaluru",
+   "start_date": "2027-04-05",
+   "days": 1,
+   "budget": 28000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "hiking",
+    "adventure",
+    "history"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0220",
+  "split": "train",
+  "request": {
+   "destination": "Bhuj",
+   "start_date": "2027-03-20",
+   "days": 4,
+   "budget": 53000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "nature"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0221",
+  "split": "train",
+  "request": {
+   "destination": "Prague",
+   "start_date": "2027-05-09",
+   "days": 4,
+   "budget": 1400.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "hiking",
+    "markets"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0222",
+  "split": "train",
+  "request": {
+   "destination": "Chiang Mai",
+   "start_date": "2027-06-28",
+   "days": 3,
+   "budget": 2900.0,
+   "currency": "THB",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "beaches",
+    "adventure"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0223",
+  "split": "train",
+  "request": {
+   "destination": "Ahmedabad",
+   "start_date": "2027-04-27",
+   "days": 6,
+   "budget": 53000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0224",
+  "split": "train",
+  "request": {
+   "destination": "Phuket",
+   "start_date": "2027-04-11",
+   "days": 1,
+   "budget": 6000.0,
+   "currency": "THB",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "shopping"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0225",
+  "split": "train",
+  "request": {
+   "destination": "Nainital",
+   "start_date": "2027-05-01",
+   "days": 4,
+   "budget": 140000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "food"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0226",
+  "split": "train",
+  "request": {
+   "destination": "Manali",
+   "start_date": "2027-03-26",
+   "days": 4,
+   "budget": 21000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "museums"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0227",
+  "split": "train",
+  "request": {
+   "destination": "Phuket",
+   "start_date": "2027-06-25",
+   "days": 1,
+   "budget": 2500.0,
+   "currency": "THB",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "nightlife"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0228",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-02-12",
+   "days": 1,
+   "budget": 6600.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "markets",
+    "art"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0229",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-05-27",
+   "days": 4,
+   "budget": 43000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "architecture"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0230",
+  "split": "train",
+  "request": {
+   "destination": "Kolkata",
+   "start_date": "2027-02-16",
+   "days": 3,
+   "budget": 88000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "shopping"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0231",
+  "split": "train",
+  "request": {
+   "destination": "Coorg",
+   "start_date": "2027-04-28",
+   "days": 1,
+   "budget": 10000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "wildlife"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0232",
+  "split": "train",
+  "request": {
+   "destination": "Jaipur",
+   "start_date": "2027-02-09",
+   "days": 6,
+   "budget": 53000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "temples",
+    "adventure",
+    "cafes"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0233",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-06-16",
+   "days": 1,
+   "budget": 3800.0,
+   "currency": "AED",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "hiking"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0234",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-02-25",
+   "days": 1,
+   "budget": 18000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "markets",
+    "adventure",
+    "art"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0235",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-05-28",
+   "days": 3,
+   "budget": 47000.0,
+   "currency": "JPY",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "photography"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0236",
+  "split": "train",
+  "request": {
+   "destination": "Istanbul",
+   "start_date": "2027-03-12",
+   "days": 4,
+   "budget": 920.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "temples"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0237",
+  "split": "train",
+  "request": {
+   "destination": "Aurangabad",
+   "start_date": "2027-04-14",
+   "days": 4,
+   "budget": 76000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "cafes",
+    "adventure",
+    "wildlife"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0238",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-02-03",
+   "days": 3,
+   "budget": 14000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "photography"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0239",
+  "split": "train",
+  "request": {
+   "destination": "Leh",
+   "start_date": "2027-03-25",
+   "days": 2,
+   "budget": 16000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "shopping",
+    "markets",
+    "food"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0240",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-05-09",
+   "days": 1,
+   "budget": 2600.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0241",
+  "split": "train",
+  "request": {
+   "destination": "Mysuru",
+   "start_date": "2027-04-08",
+   "days": 4,
+   "budget": 32000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "beaches",
+    "wildlife"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0242",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-01-28",
+   "days": 3,
+   "budget": 1100.0,
+   "currency": "AED",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "cafes",
+    "art",
+    "beaches"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0243",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-03-07",
+   "days": 5,
+   "budget": 29000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "photography",
+    "food",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0244",
+  "split": "train",
+  "request": {
+   "destination": "Kathmandu",
+   "start_date": "2026-12-24",
+   "days": 6,
+   "budget": 82000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0245",
+  "split": "train",
+  "request": {
+   "destination": "Darjeeling",
+   "start_date": "2027-04-10",
+   "days": 3,
+   "budget": 76000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0246",
+  "split": "train",
+  "request": {
+   "destination": "Amsterdam",
+   "start_date": "2027-06-10",
+   "days": 3,
+   "budget": 1100.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "museums"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0247",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-03-30",
+   "days": 5,
+   "budget": 21000.0,
+   "currency": "AED",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "nature",
+    "markets"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0248",
+  "split": "train",
+  "request": {
+   "destination": "Coorg",
+   "start_date": "2027-03-28",
+   "days": 2,
+   "budget": 17000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "adventure",
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0249",
+  "split": "train",
+  "request": {
+   "destination": "Prague",
+   "start_date": "2027-03-16",
+   "days": 4,
+   "budget": 1200.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "cafes",
+    "food",
+    "beaches"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0250",
+  "split": "train",
+  "request": {
+   "destination": "Barcelona",
+   "start_date": "2027-05-16",
+   "days": 5,
+   "budget": 1400.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "beaches",
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0251",
+  "split": "train",
+  "request": {
+   "destination": "Jodhpur",
+   "start_date": "2027-04-06",
+   "days": 5,
+   "budget": 150000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0252",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-05-23",
+   "days": 4,
+   "budget": 120000.0,
+   "currency": "JPY",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0253",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2027-03-23",
+   "days": 2,
+   "budget": 2900.0,
+   "currency": "MYR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "history",
+    "hiking"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0254",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-03-10",
+   "days": 4,
+   "budget": 38000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "hiking",
+    "adventure"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0255",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2026-12-19",
+   "days": 1,
+   "budget": 3900.0,
+   "currency": "MYR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "temples"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0256",
+  "split": "train",
+  "request": {
+   "destination": "Chiang Mai",
+   "start_date": "2027-01-16",
+   "days": 1,
+   "budget": 9100.0,
+   "currency": "THB",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "architecture",
+    "museums",
+    "hiking"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0257",
+  "split": "train",
+  "request": {
+   "destination": "Udaipur",
+   "start_date": "2026-12-22",
+   "days": 6,
+   "budget": 35000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "temples",
+    "food",
+    "adventure"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0258",
+  "split": "train",
+  "request": {
+   "destination": "Seoul",
+   "start_date": "2027-05-13",
+   "days": 4,
+   "budget": 3300000.0,
+   "currency": "KRW",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "beaches"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0259",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-03-24",
+   "days": 2,
+   "budget": 78000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "markets",
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0260",
+  "split": "train",
+  "request": {
+   "destination": "Manali",
+   "start_date": "2027-05-28",
+   "days": 6,
+   "budget": 62000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "history",
+    "cafes",
+    "adventure"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0261",
+  "split": "train",
+  "request": {
+   "destination": "Hanoi",
+   "start_date": "2027-06-26",
+   "days": 4,
+   "budget": 31000000.0,
+   "currency": "VND",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "temples",
+    "photography",
+    "shopping"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0262",
+  "split": "train",
+  "request": {
+   "destination": "Sydney",
+   "start_date": "2027-05-31",
+   "days": 4,
+   "budget": 5300.0,
+   "currency": "AUD",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0263",
+  "split": "train",
+  "request": {
+   "destination": "Jaipur",
+   "start_date": "2027-03-01",
+   "days": 4,
+   "budget": 65000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "wildlife",
+    "nature"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0264",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2027-01-11",
+   "days": 5,
+   "budget": 270000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "hiking"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0265",
+  "split": "train",
+  "request": {
+   "destination": "Hyderabad",
+   "start_date": "2027-03-05",
+   "days": 3,
+   "budget": 52000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "temples"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0266",
+  "split": "train",
+  "request": {
+   "destination": "Paris",
+   "start_date": "2027-06-07",
+   "days": 2,
+   "budget": 400.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "food"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0267",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-05-06",
+   "days": 3,
+   "budget": 54000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0268",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2027-04-18",
+   "days": 4,
+   "budget": 100000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "markets",
+    "museums"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0269",
+  "split": "train",
+  "request": {
+   "destination": "Chiang Mai",
+   "start_date": "2027-01-24",
+   "days": 3,
+   "budget": 26000.0,
+   "currency": "THB",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "architecture",
+    "beaches",
+    "hiking"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0270",
+  "split": "train",
+  "request": {
+   "destination": "Udaipur",
+   "start_date": "2027-05-12",
+   "days": 2,
+   "budget": 2100.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "nature",
+    "adventure"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0271",
+  "split": "train",
+  "request": {
+   "destination": "Coorg",
+   "start_date": "2027-06-17",
+   "days": 4,
+   "budget": 7800.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "hiking",
+    "wildlife",
+    "temples"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0272",
+  "split": "train",
+  "request": {
+   "destination": "Nainital",
+   "start_date": "2027-01-13",
+   "days": 4,
+   "budget": 23000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "temples",
+    "beaches"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0273",
+  "split": "train",
+  "request": {
+   "destination": "Seoul",
+   "start_date": "2027-05-21",
+   "days": 3,
+   "budget": 1200000.0,
+   "currency": "KRW",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "beaches",
+    "nature",
+    "shopping"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0274",
+  "split": "train",
+  "request": {
+   "destination": "Mumbai",
+   "start_date": "2027-03-04",
+   "days": 2,
+   "budget": 52000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "temples",
+    "photography",
+    "food"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0275",
+  "split": "train",
+  "request": {
+   "destination": "Ooty",
+   "start_date": "2027-02-01",
+   "days": 2,
+   "budget": 4800.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "nightlife",
+    "shopping"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0276",
+  "split": "train",
+  "request": {
+   "destination": "Amsterdam",
+   "start_date": "2026-12-21",
+   "days": 3,
+   "budget": 4000.0,
+   "currency": "EUR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0277",
+  "split": "train",
+  "request": {
+   "destination": "Darjeeling",
+   "start_date": "2027-05-29",
+   "days": 3,
+   "budget": 47000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "nature",
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0278",
+  "split": "train",
+  "request": {
+   "destination": "Rishikesh",
+   "start_date": "2027-05-30",
+   "days": 3,
+   "budget": 97000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "temples"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0279",
+  "split": "train",
+  "request": {
+   "destination": "Coorg",
+   "start_date": "2026-12-29",
+   "days": 3,
+   "budget": 22000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "beaches"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0280",
+  "split": "train",
+  "request": {
+   "destination": "Kathmandu",
+   "start_date": "2027-03-19",
+   "days": 2,
+   "budget": 58000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "temples",
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0281",
+  "split": "train",
+  "request": {
+   "destination": "Barcelona",
+   "start_date": "2027-03-29",
+   "days": 4,
+   "budget": 5000.0,
+   "currency": "EUR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "beaches",
+    "architecture",
+    "hiking"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0282",
+  "split": "train",
+  "request": {
+   "destination": "Hanoi",
+   "start_date": "2027-04-21",
+   "days": 1,
+   "budget": 1100000.0,
+   "currency": "VND",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "nature",
+    "cafes"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0283",
+  "split": "train",
+  "request": {
+   "destination": "New York City",
+   "start_date": "2027-04-20",
+   "days": 5,
+   "budget": 16000.0,
+   "currency": "USD",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "cafes"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0284",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-06-06",
+   "days": 3,
+   "budget": 16000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "architecture",
+    "photography"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0285",
+  "split": "train",
+  "request": {
+   "destination": "Malé",
+   "start_date": "2027-05-22",
+   "days": 2,
+   "budget": 1000.0,
+   "currency": "USD",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "architecture"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0286",
+  "split": "train",
+  "request": {
+   "destination": "Puducherry",
+   "start_date": "2027-05-14",
+   "days": 5,
+   "budget": 49000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife",
+    "photography"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0287",
+  "split": "train",
+  "request": {
+   "destination": "Agra",
+   "start_date": "2026-12-28",
+   "days": 5,
+   "budget": 23000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0288",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-01-05",
+   "days": 3,
+   "budget": 60000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "photography",
+    "museums"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0289",
+  "split": "train",
+  "request": {
+   "destination": "Port Blair",
+   "start_date": "2027-02-28",
+   "days": 4,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "adventure",
+    "food"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0290",
+  "split": "train",
+  "request": {
+   "destination": "Shillong",
+   "start_date": "2027-05-19",
+   "days": 4,
+   "budget": 16000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "shopping",
+    "history",
+    "adventure"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0291",
+  "split": "train",
+  "request": {
+   "destination": "Mumbai",
+   "start_date": "2027-04-14",
+   "days": 4,
+   "budget": 110000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "adventure",
+    "nightlife"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0292",
+  "split": "train",
+  "request": {
+   "destination": "Chiang Mai",
+   "start_date": "2026-12-24",
+   "days": 3,
+   "budget": 46000.0,
+   "currency": "THB",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "architecture"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0293",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2027-05-30",
+   "days": 4,
+   "budget": 78000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "architecture",
+    "food",
+    "hiking"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0294",
+  "split": "train",
+  "request": {
+   "destination": "Leh",
+   "start_date": "2027-02-26",
+   "days": 2,
+   "budget": 3200.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "adventure"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0295",
+  "split": "train",
+  "request": {
+   "destination": "Kolkata",
+   "start_date": "2027-01-11",
+   "days": 2,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "temples",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0296",
+  "split": "train",
+  "request": {
+   "destination": "Malé",
+   "start_date": "2027-02-27",
+   "days": 3,
+   "budget": 240.0,
+   "currency": "USD",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "food",
+    "cafes",
+    "history"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0297",
+  "split": "train",
+  "request": {
+   "destination": "Prague",
+   "start_date": "2027-06-05",
+   "days": 3,
+   "budget": 110.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "markets",
+    "nature",
+    "beaches"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0298",
+  "split": "train",
+  "request": {
+   "destination": "Rishikesh",
+   "start_date": "2027-05-18",
+   "days": 5,
+   "budget": 55000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "museums"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0299",
+  "split": "train",
+  "request": {
+   "destination": "Ahmedabad",
+   "start_date": "2027-05-04",
+   "days": 2,
+   "budget": 110000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "wildlife",
+    "hiking",
+    "adventure"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0300",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-06-18",
+   "days": 3,
+   "budget": 8900.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0301",
+  "split": "train",
+  "request": {
+   "destination": "Rome",
+   "start_date": "2027-03-13",
+   "days": 2,
+   "budget": 1300.0,
+   "currency": "EUR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "hiking",
+    "shopping",
+    "nature"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0302",
+  "split": "train",
+  "request": {
+   "destination": "Jaisalmer",
+   "start_date": "2026-12-30",
+   "days": 3,
+   "budget": 6100.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0303",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2027-03-23",
+   "days": 3,
+   "budget": 74000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "markets",
+    "architecture",
+    "beaches"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0304",
+  "split": "train",
+  "request": {
+   "destination": "Hampi",
+   "start_date": "2027-01-21",
+   "days": 2,
+   "budget": 10000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "hiking",
+    "shopping",
+    "museums"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0305",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-05-20",
+   "days": 1,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0306",
+  "split": "train",
+  "request": {
+   "destination": "Chennai",
+   "start_date": "2027-02-27",
+   "days": 3,
+   "budget": 43000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "architecture"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0307",
+  "split": "train",
+  "request": {
+   "destination": "Madurai",
+   "start_date": "2026-12-27",
+   "days": 3,
+   "budget": 18000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "museums"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0308",
+  "split": "train",
+  "request": {
+   "destination": "Port Blair",
+   "start_date": "2027-06-16",
+   "days": 4,
+   "budget": 85000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0309",
+  "split": "train",
+  "request": {
+   "destination": "Kyoto",
+   "start_date": "2027-05-21",
+   "days": 4,
+   "budget": 230000.0,
+   "currency": "JPY",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "food",
+    "nightlife",
+    "history"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0310",
+  "split": "train",
+  "request": {
+   "destination": "Jaisalmer",
+   "start_date": "2027-05-04",
+   "days": 6,
+   "budget": 56000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "architecture",
+    "shopping"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0311",
+  "split": "train",
+  "request": {
+   "destination": "Madurai",
+   "start_date": "2027-05-14",
+   "days": 2,
+   "budget": 18000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "adventure",
+    "nightlife"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0312",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-04-08",
+   "days": 3,
+   "budget": 81000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0313",
+  "split": "train",
+  "request": {
+   "destination": "Ubud, Bali",
+   "start_date": "2027-03-01",
+   "days": 4,
+   "budget": 3600000.0,
+   "currency": "IDR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nature"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0314",
+  "split": "train",
+  "request": {
+   "destination": "Paris",
+   "start_date": "2026-12-30",
+   "days": 2,
+   "budget": 310.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "history",
+    "art"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0315",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-02-12",
+   "days": 3,
+   "budget": 3900.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "adventure",
+    "cafes",
+    "shopping"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0316",
+  "split": "train",
+  "request": {
+   "destination": "Dharamshala",
+   "start_date": "2027-04-02",
+   "days": 6,
+   "budget": 62000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "art"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0317",
+  "split": "train",
+  "request": {
+   "destination": "Bangkok",
+   "start_date": "2027-06-19",
+   "days": 3,
+   "budget": 13000.0,
+   "currency": "THB",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "temples"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0318",
+  "split": "train",
+  "request": {
+   "destination": "Colombo",
+   "start_date": "2027-02-23",
+   "days": 2,
+   "budget": 26000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "history"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0319",
+  "split": "train",
+  "request": {
+   "destination": "New York City",
+   "start_date": "2027-03-25",
+   "days": 4,
+   "budget": 1000.0,
+   "currency": "USD",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "adventure",
+    "museums",
+    "wildlife"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0320",
+  "split": "train",
+  "request": {
+   "destination": "Seoul",
+   "start_date": "2027-03-09",
+   "days": 3,
+   "budget": 1300000.0,
+   "currency": "KRW",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0321",
+  "split": "train",
+  "request": {
+   "destination": "Munnar",
+   "start_date": "2027-05-04",
+   "days": 2,
+   "budget": 31000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0322",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-06-13",
+   "days": 4,
+   "budget": 7800.0,
+   "currency": "AED",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "shopping",
+    "wildlife"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0323",
+  "split": "train",
+  "request": {
+   "destination": "Shillong",
+   "start_date": "2027-06-08",
+   "days": 2,
+   "budget": 33000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0324",
+  "split": "train",
+  "request": {
+   "destination": "Chiang Mai",
+   "start_date": "2027-04-15",
+   "days": 1,
+   "budget": 820.0,
+   "currency": "THB",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "adventure",
+    "temples"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0325",
+  "split": "train",
+  "request": {
+   "destination": "Hampi",
+   "start_date": "2027-02-27",
+   "days": 2,
+   "budget": 66000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "hiking",
+    "markets"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0326",
+  "split": "train",
+  "request": {
+   "destination": "Dharamshala",
+   "start_date": "2027-03-17",
+   "days": 4,
+   "budget": 61000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0327",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-05-03",
+   "days": 4,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "wildlife",
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0328",
+  "split": "train",
+  "request": {
+   "destination": "Ahmedabad",
+   "start_date": "2027-05-16",
+   "days": 5,
+   "budget": 110000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "museums"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0329",
+  "split": "train",
+  "request": {
+   "destination": "Amsterdam",
+   "start_date": "2027-05-31",
+   "days": 1,
+   "budget": 720.0,
+   "currency": "EUR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "nature"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0330",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-06-27",
+   "days": 5,
+   "budget": 23000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "temples"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0331",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-05-19",
+   "days": 2,
+   "budget": 3100.0,
+   "currency": "AED",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "shopping"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0332",
+  "split": "train",
+  "request": {
+   "destination": "Agra",
+   "start_date": "2027-04-14",
+   "days": 3,
+   "budget": 74000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "shopping",
+    "temples"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0333",
+  "split": "train",
+  "request": {
+   "destination": "Ho Chi Minh City",
+   "start_date": "2027-06-08",
+   "days": 6,
+   "budget": 4800000.0,
+   "currency": "VND",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "architecture",
+    "beaches"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0334",
+  "split": "train",
+  "request": {
+   "destination": "Khajuraho",
+   "start_date": "2027-03-16",
+   "days": 5,
+   "budget": 5100.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "beaches",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0335",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2027-05-30",
+   "days": 2,
+   "budget": 3100.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "cafes"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0336",
+  "split": "train",
+  "request": {
+   "destination": "Gangtok",
+   "start_date": "2027-05-10",
+   "days": 3,
+   "budget": 29000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "food"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0337",
+  "split": "train",
+  "request": {
+   "destination": "Jodhpur",
+   "start_date": "2027-03-07",
+   "days": 2,
+   "budget": 8300.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0338",
+  "split": "train",
+  "request": {
+   "destination": "Kolkata",
+   "start_date": "2027-04-16",
+   "days": 2,
+   "budget": 26000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife",
+    "nature"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0339",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-03-20",
+   "days": 5,
+   "budget": 36000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "markets",
+    "history"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0340",
+  "split": "train",
+  "request": {
+   "destination": "Port Blair",
+   "start_date": "2027-02-07",
+   "days": 3,
+   "budget": 19000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "nature",
+    "hiking",
+    "food"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0341",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2027-05-11",
+   "days": 3,
+   "budget": 95000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "museums",
+    "hiking"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0342",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-02-02",
+   "days": 2,
+   "budget": 34000.0,
+   "currency": "JPY",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "hiking",
+    "wildlife"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0343",
+  "split": "train",
+  "request": {
+   "destination": "Delhi",
+   "start_date": "2027-01-11",
+   "days": 4,
+   "budget": 16000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "architecture"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0344",
+  "split": "train",
+  "request": {
+   "destination": "Leh",
+   "start_date": "2027-01-30",
+   "days": 3,
+   "budget": 26000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "beaches",
+    "food",
+    "cafes"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0345",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-06-03",
+   "days": 4,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "history",
+    "architecture",
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0346",
+  "split": "train",
+  "request": {
+   "destination": "Istanbul",
+   "start_date": "2027-03-15",
+   "days": 3,
+   "budget": 150.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife",
+    "history"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0347",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2026-12-17",
+   "days": 3,
+   "budget": 6900.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0348",
+  "split": "train",
+  "request": {
+   "destination": "Ho Chi Minh City",
+   "start_date": "2027-06-28",
+   "days": 4,
+   "budget": 38000000.0,
+   "currency": "VND",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "beaches",
+    "food",
+    "nightlife"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0349",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2027-06-15",
+   "days": 2,
+   "budget": 140.0,
+   "currency": "MYR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "cafes",
+    "temples",
+    "architecture"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0350",
+  "split": "train",
+  "request": {
+   "destination": "Agra",
+   "start_date": "2026-12-17",
+   "days": 3,
+   "budget": 150000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "adventure",
+    "food"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0351",
+  "split": "train",
+  "request": {
+   "destination": "Prague",
+   "start_date": "2027-03-18",
+   "days": 5,
+   "budget": 320.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "cafes",
+    "shopping"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0352",
+  "split": "train",
+  "request": {
+   "destination": "Malé",
+   "start_date": "2027-06-20",
+   "days": 4,
+   "budget": 2100.0,
+   "currency": "USD",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0353",
+  "split": "train",
+  "request": {
+   "destination": "Chennai",
+   "start_date": "2027-04-16",
+   "days": 5,
+   "budget": 39000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "museums",
+    "shopping"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0354",
+  "split": "train",
+  "request": {
+   "destination": "Madurai",
+   "start_date": "2027-06-07",
+   "days": 4,
+   "budget": 26000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "shopping",
+    "food"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0355",
+  "split": "train",
+  "request": {
+   "destination": "Port Blair",
+   "start_date": "2027-06-12",
+   "days": 5,
+   "budget": 120000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "art"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0356",
+  "split": "train",
+  "request": {
+   "destination": "Lisbon",
+   "start_date": "2027-02-07",
+   "days": 5,
+   "budget": 2000.0,
+   "currency": "EUR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "markets",
+    "nightlife",
+    "hiking"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0357",
+  "split": "train",
+  "request": {
+   "destination": "Mumbai",
+   "start_date": "2027-04-07",
+   "days": 3,
+   "budget": 21000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "food",
+    "photography",
+    "beaches"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0358",
+  "split": "train",
+  "request": {
+   "destination": "Udaipur",
+   "start_date": "2027-01-19",
+   "days": 5,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0359",
+  "split": "train",
+  "request": {
+   "destination": "Hampi",
+   "start_date": "2027-03-22",
+   "days": 3,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "adventure",
+    "photography",
+    "beaches"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0360",
+  "split": "train",
+  "request": {
+   "destination": "London",
+   "start_date": "2027-06-13",
+   "days": 4,
+   "budget": 3500.0,
+   "currency": "GBP",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "markets"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0361",
+  "split": "train",
+  "request": {
+   "destination": "Ahmedabad",
+   "start_date": "2027-01-20",
+   "days": 5,
+   "budget": 37000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "wildlife",
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0362",
+  "split": "train",
+  "request": {
+   "destination": "Kathmandu",
+   "start_date": "2027-06-04",
+   "days": 2,
+   "budget": 29000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "art",
+    "nightlife"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0363",
+  "split": "train",
+  "request": {
+   "destination": "Hyderabad",
+   "start_date": "2027-03-13",
+   "days": 2,
+   "budget": 30000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "food",
+    "nightlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0364",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-04-05",
+   "days": 2,
+   "budget": 4500.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "hiking"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0365",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2027-04-07",
+   "days": 4,
+   "budget": 6600.0,
+   "currency": "MYR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "nature",
+    "food"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0366",
+  "split": "train",
+  "request": {
+   "destination": "Amritsar",
+   "start_date": "2027-06-08",
+   "days": 4,
+   "budget": 14000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "art",
+    "food",
+    "beaches"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0367",
+  "split": "train",
+  "request": {
+   "destination": "Chennai",
+   "start_date": "2027-03-25",
+   "days": 1,
+   "budget": 8900.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "nature",
+    "architecture",
+    "photography"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0368",
+  "split": "train",
+  "request": {
+   "destination": "Bengaluru",
+   "start_date": "2027-04-26",
+   "days": 2,
+   "budget": 73000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0369",
+  "split": "train",
+  "request": {
+   "destination": "Kathmandu",
+   "start_date": "2027-05-27",
+   "days": 4,
+   "budget": 81000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "shopping",
+    "markets"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0370",
+  "split": "train",
+  "request": {
+   "destination": "Agra",
+   "start_date": "2027-02-24",
+   "days": 3,
+   "budget": 21000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "markets",
+    "nightlife",
+    "food"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0371",
+  "split": "train",
+  "request": {
+   "destination": "Mumbai",
+   "start_date": "2027-01-10",
+   "days": 3,
+   "budget": 6800.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "hiking",
+    "architecture"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0372",
+  "split": "train",
+  "request": {
+   "destination": "Agra",
+   "start_date": "2027-05-13",
+   "days": 6,
+   "budget": 92000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "wildlife"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0373",
+  "split": "train",
+  "request": {
+   "destination": "Malé",
+   "start_date": "2027-05-23",
+   "days": 3,
+   "budget": 1300.0,
+   "currency": "USD",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "beaches",
+    "hiking"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0374",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2027-02-02",
+   "days": 2,
+   "budget": 880.0,
+   "currency": "MYR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "nature",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0375",
+  "split": "train",
+  "request": {
+   "destination": "Darjeeling",
+   "start_date": "2027-01-05",
+   "days": 3,
+   "budget": 100000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0376",
+  "split": "train",
+  "request": {
+   "destination": "Madurai",
+   "start_date": "2027-02-06",
+   "days": 5,
+   "budget": 51000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "shopping"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0377",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-05-13",
+   "days": 2,
+   "budget": 68000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "wildlife"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0378",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-01-05",
+   "days": 3,
+   "budget": 150000.0,
+   "currency": "JPY",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "museums"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0379",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-06-13",
+   "days": 2,
+   "budget": 140000.0,
+   "currency": "JPY",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0380",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-02-28",
+   "days": 2,
+   "budget": 290000.0,
+   "currency": "JPY",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "markets"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0381",
+  "split": "train",
+  "request": {
+   "destination": "Dubai",
+   "start_date": "2027-04-06",
+   "days": 3,
+   "budget": 12000.0,
+   "currency": "AED",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "cafes",
+    "temples",
+    "architecture"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0382",
+  "split": "train",
+  "request": {
+   "destination": "Amsterdam",
+   "start_date": "2027-04-18",
+   "days": 3,
+   "budget": 1200.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "adventure",
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0383",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-01-10",
+   "days": 4,
+   "budget": 58000.0,
+   "currency": "JPY",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0384",
+  "split": "train",
+  "request": {
+   "destination": "Kyoto",
+   "start_date": "2027-02-06",
+   "days": 1,
+   "budget": 32000.0,
+   "currency": "JPY",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0385",
+  "split": "train",
+  "request": {
+   "destination": "Kolkata",
+   "start_date": "2027-02-06",
+   "days": 4,
+   "budget": 16000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "food",
+    "wildlife"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0386",
+  "split": "train",
+  "request": {
+   "destination": "Munnar",
+   "start_date": "2026-12-28",
+   "days": 2,
+   "budget": 52000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "relaxed",
+   "interests": [
+    "food"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0387",
+  "split": "train",
+  "request": {
+   "destination": "Chennai",
+   "start_date": "2026-12-28",
+   "days": 2,
+   "budget": 44000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0388",
+  "split": "train",
+  "request": {
+   "destination": "Kyoto",
+   "start_date": "2027-03-24",
+   "days": 4,
+   "budget": 220000.0,
+   "currency": "JPY",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "nature",
+    "architecture",
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0389",
+  "split": "train",
+  "request": {
+   "destination": "Ahmedabad",
+   "start_date": "2027-01-04",
+   "days": 3,
+   "budget": 26000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "architecture",
+    "cafes",
+    "wildlife"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0390",
+  "split": "train",
+  "request": {
+   "destination": "Puri",
+   "start_date": "2027-02-06",
+   "days": 3,
+   "budget": 6300.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "markets",
+    "cafes"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0391",
+  "split": "train",
+  "request": {
+   "destination": "Hyderabad",
+   "start_date": "2027-04-20",
+   "days": 3,
+   "budget": 22000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "food"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0392",
+  "split": "train",
+  "request": {
+   "destination": "Colombo",
+   "start_date": "2027-03-28",
+   "days": 5,
+   "budget": 300000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "photography"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "train-0393",
+  "split": "train",
+  "request": {
+   "destination": "Barcelona",
+   "start_date": "2027-05-16",
+   "days": 3,
+   "budget": 1100.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "cafes"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0394",
+  "split": "train",
+  "request": {
+   "destination": "Dharamshala",
+   "start_date": "2027-05-24",
+   "days": 3,
+   "budget": 200000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "shopping"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0395",
+  "split": "train",
+  "request": {
+   "destination": "Shillong",
+   "start_date": "2027-04-18",
+   "days": 3,
+   "budget": 48000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "shopping"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0396",
+  "split": "train",
+  "request": {
+   "destination": "Chiang Mai",
+   "start_date": "2027-04-16",
+   "days": 6,
+   "budget": 96000.0,
+   "currency": "THB",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "history",
+    "cafes"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0397",
+  "split": "train",
+  "request": {
+   "destination": "Nainital",
+   "start_date": "2027-06-04",
+   "days": 3,
+   "budget": 53000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "photography",
+    "food"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0398",
+  "split": "train",
+  "request": {
+   "destination": "Udaipur",
+   "start_date": "2027-04-13",
+   "days": 6,
+   "budget": 220000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0399",
+  "split": "train",
+  "request": {
+   "destination": "Kuala Lumpur",
+   "start_date": "2027-01-29",
+   "days": 4,
+   "budget": 2800.0,
+   "currency": "MYR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "art",
+    "wildlife",
+    "food"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0400",
+  "split": "train",
+  "request": {
+   "destination": "Munnar",
+   "start_date": "2027-02-16",
+   "days": 3,
+   "budget": 7800.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "wildlife",
+    "history"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0401",
+  "split": "train",
+  "request": {
+   "destination": "Sydney",
+   "start_date": "2027-06-19",
+   "days": 3,
+   "budget": 820.0,
+   "currency": "AUD",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "wildlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0402",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-06-27",
+   "days": 4,
+   "budget": 340000.0,
+   "currency": "JPY",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "adventure",
+    "photography"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0403",
+  "split": "train",
+  "request": {
+   "destination": "Paris",
+   "start_date": "2027-03-11",
+   "days": 3,
+   "budget": 160.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "architecture",
+    "beaches",
+    "cafes"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0404",
+  "split": "train",
+  "request": {
+   "destination": "Jodhpur",
+   "start_date": "2027-04-27",
+   "days": 3,
+   "budget": 19000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "architecture",
+    "museums"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0405",
+  "split": "train",
+  "request": {
+   "destination": "Kolkata",
+   "start_date": "2027-04-04",
+   "days": 4,
+   "budget": 29000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "food",
+    "nightlife"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0406",
+  "split": "train",
+  "request": {
+   "destination": "Darjeeling",
+   "start_date": "2027-02-17",
+   "days": 4,
+   "budget": 7300.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "temples",
+    "adventure"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0407",
+  "split": "train",
+  "request": {
+   "destination": "Malé",
+   "start_date": "2027-02-23",
+   "days": 3,
+   "budget": 630.0,
+   "currency": "USD",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "history",
+    "shopping",
+    "cafes"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0408",
+  "split": "train",
+  "request": {
+   "destination": "Khajuraho",
+   "start_date": "2027-05-20",
+   "days": 2,
+   "budget": 2200.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "museums",
+    "food",
+    "nightlife"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0409",
+  "split": "train",
+  "request": {
+   "destination": "Rishikesh",
+   "start_date": "2027-01-31",
+   "days": 3,
+   "budget": 110000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "hiking",
+    "cafes",
+    "food"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0410",
+  "split": "train",
+  "request": {
+   "destination": "Ho Chi Minh City",
+   "start_date": "2027-01-04",
+   "days": 4,
+   "budget": 21000000.0,
+   "currency": "VND",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0411",
+  "split": "train",
+  "request": {
+   "destination": "Puducherry",
+   "start_date": "2027-01-29",
+   "days": 1,
+   "budget": 32000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "architecture"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0412",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-06-22",
+   "days": 6,
+   "budget": 330000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "nature",
+    "markets"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0413",
+  "split": "train",
+  "request": {
+   "destination": "Kochi",
+   "start_date": "2027-02-13",
+   "days": 1,
+   "budget": 4000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife",
+    "museums",
+    "nature"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0414",
+  "split": "train",
+  "request": {
+   "destination": "Phuket",
+   "start_date": "2027-03-16",
+   "days": 1,
+   "budget": 6800.0,
+   "currency": "THB",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "markets",
+    "cafes",
+    "food"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0415",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-03-11",
+   "days": 4,
+   "budget": 43000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "food",
+    "museums"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0416",
+  "split": "train",
+  "request": {
+   "destination": "Chiang Mai",
+   "start_date": "2027-03-11",
+   "days": 2,
+   "budget": 8100.0,
+   "currency": "THB",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "adventure"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0417",
+  "split": "train",
+  "request": {
+   "destination": "Ho Chi Minh City",
+   "start_date": "2027-03-22",
+   "days": 2,
+   "budget": 9600000.0,
+   "currency": "VND",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "hiking",
+    "history",
+    "beaches"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0418",
+  "split": "train",
+  "request": {
+   "destination": "Jaipur",
+   "start_date": "2027-04-09",
+   "days": 3,
+   "budget": 20000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "cafes"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0419",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-04-28",
+   "days": 4,
+   "budget": 26000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife",
+    "adventure"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0420",
+  "split": "train",
+  "request": {
+   "destination": "Nainital",
+   "start_date": "2027-04-03",
+   "days": 2,
+   "budget": 93000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0421",
+  "split": "train",
+  "request": {
+   "destination": "Ubud, Bali",
+   "start_date": "2027-01-05",
+   "days": 3,
+   "budget": 9100000.0,
+   "currency": "IDR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "markets"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0422",
+  "split": "train",
+  "request": {
+   "destination": "Amritsar",
+   "start_date": "2027-05-13",
+   "days": 2,
+   "budget": 21000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "museums",
+    "cafes",
+    "art"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0423",
+  "split": "train",
+  "request": {
+   "destination": "Mahabaleshwar",
+   "start_date": "2027-02-05",
+   "days": 3,
+   "budget": 10000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "markets",
+    "beaches"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0424",
+  "split": "train",
+  "request": {
+   "destination": "Ooty",
+   "start_date": "2027-01-26",
+   "days": 1,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "shopping"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0425",
+  "split": "train",
+  "request": {
+   "destination": "Shimla",
+   "start_date": "2027-02-12",
+   "days": 3,
+   "budget": 14000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "art",
+    "temples"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0426",
+  "split": "train",
+  "request": {
+   "destination": "Tokyo",
+   "start_date": "2027-02-22",
+   "days": 3,
+   "budget": 210000.0,
+   "currency": "JPY",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "photography",
+    "shopping"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0427",
+  "split": "train",
+  "request": {
+   "destination": "Hampi",
+   "start_date": "2027-05-12",
+   "days": 3,
+   "budget": 13000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "wildlife",
+    "nightlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0428",
+  "split": "train",
+  "request": {
+   "destination": "Phuket",
+   "start_date": "2027-06-09",
+   "days": 3,
+   "budget": 20000.0,
+   "currency": "THB",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "wildlife"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0429",
+  "split": "train",
+  "request": {
+   "destination": "Jodhpur",
+   "start_date": "2027-04-09",
+   "days": 3,
+   "budget": 120000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "nature",
+    "markets",
+    "photography"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0430",
+  "split": "train",
+  "request": {
+   "destination": "Kolkata",
+   "start_date": "2027-05-13",
+   "days": 4,
+   "budget": 20000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "beaches"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0431",
+  "split": "train",
+  "request": {
+   "destination": "Aurangabad",
+   "start_date": "2027-04-01",
+   "days": 5,
+   "budget": 65000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "art"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0432",
+  "split": "train",
+  "request": {
+   "destination": "Amritsar",
+   "start_date": "2027-03-04",
+   "days": 3,
+   "budget": 9800.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "beaches",
+    "nightlife"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0433",
+  "split": "train",
+  "request": {
+   "destination": "Bhuj",
+   "start_date": "2027-04-15",
+   "days": 3,
+   "budget": 14000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "architecture",
+    "history",
+    "wildlife"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "train-0434",
+  "split": "train",
+  "request": {
+   "destination": "Delhi",
+   "start_date": "2027-04-20",
+   "days": 1,
+   "budget": 5300.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "photography",
+    "hiking"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0435",
+  "split": "train",
+  "request": {
+   "destination": "Dharamshala",
+   "start_date": "2027-05-11",
+   "days": 3,
+   "budget": 20000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "photography",
+    "history",
+    "wildlife"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0436",
+  "split": "train",
+  "request": {
+   "destination": "Pune",
+   "start_date": "2026-12-17",
+   "days": 3,
+   "budget": 13000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "art",
+    "wildlife",
+    "food"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "train-0437",
+  "split": "train",
+  "request": {
+   "destination": "Ubud, Bali",
+   "start_date": "2027-05-15",
+   "days": 1,
+   "budget": 9100000.0,
+   "currency": "IDR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "hiking",
+    "food"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "train-0438",
+  "split": "train",
+  "request": {
+   "destination": "Lisbon",
+   "start_date": "2027-03-14",
+   "days": 2,
+   "budget": 890.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "nightlife",
+    "wildlife"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0439",
+  "split": "train",
+  "request": {
+   "destination": "Coorg",
+   "start_date": "2027-04-29",
+   "days": 3,
+   "budget": 34000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "wildlife"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "train-0440",
+  "split": "train",
+  "request": {
+   "destination": "Shillong",
+   "start_date": "2027-04-06",
+   "days": 3,
+   "budget": 35000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "architecture",
+    "history",
+    "art"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0441",
+  "split": "train",
+  "request": {
+   "destination": "Goa",
+   "start_date": "2027-02-12",
+   "days": 6,
+   "budget": 41000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "beaches"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0442",
+  "split": "train",
+  "request": {
+   "destination": "Nainital",
+   "start_date": "2027-03-26",
+   "days": 4,
+   "budget": 260000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "architecture"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0443",
+  "split": "train",
+  "request": {
+   "destination": "Rishikesh",
+   "start_date": "2027-02-20",
+   "days": 5,
+   "budget": 72000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "train-0444",
+  "split": "train",
+  "request": {
+   "destination": "Alappuzha",
+   "start_date": "2027-05-15",
+   "days": 4,
+   "budget": 160000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "photography",
+    "cafes"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "train-0445",
+  "split": "train",
+  "request": {
+   "destination": "Manali",
+   "start_date": "2027-04-22",
+   "days": 3,
+   "budget": 21000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "hiking"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "train-0446",
+  "split": "train",
+  "request": {
+   "destination": "Jaipur",
+   "start_date": "2027-01-17",
+   "days": 5,
+   "budget": 35000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "adventure",
+    "photography"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "train-0447",
+  "split": "train",
+  "request": {
+   "destination": "London",
+   "start_date": "2027-06-03",
+   "days": 1,
+   "budget": 600.0,
+   "currency": "GBP",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "nightlife"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "train-0448",
+  "split": "train",
+  "request": {
+   "destination": "Port Blair",
+   "start_date": "2027-02-12",
+   "days": 4,
+   "budget": 36000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "cafes",
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "train-0449",
+  "split": "train",
+  "request": {
+   "destination": "Singapore",
+   "start_date": "2027-03-19",
+   "days": 1,
+   "budget": 280.0,
+   "currency": "SGD",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "nature"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "test-0000",
+  "split": "test",
+  "request": {
+   "destination": "Bikaner",
+   "start_date": "2027-01-19",
+   "days": 2,
+   "budget": 9000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "adventure"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "test-0001",
+  "split": "test",
+  "request": {
+   "destination": "Gokarna",
+   "start_date": "2027-01-24",
+   "days": 6,
+   "budget": 110000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "wildlife",
+    "museums"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "test-0002",
+  "split": "test",
+  "request": {
+   "destination": "Kodaikanal",
+   "start_date": "2026-12-20",
+   "days": 4,
+   "budget": 35000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "food",
+    "art"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "test-0003",
+  "split": "test",
+  "request": {
+   "destination": "Mussoorie",
+   "start_date": "2027-06-18",
+   "days": 2,
+   "budget": 55000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "history"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "test-0004",
+  "split": "test",
+  "request": {
+   "destination": "Bhubaneswar",
+   "start_date": "2027-03-08",
+   "days": 1,
+   "budget": 5100.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0005",
+  "split": "test",
+  "request": {
+   "destination": "Visakhapatnam",
+   "start_date": "2026-12-26",
+   "days": 3,
+   "budget": 13000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "beaches",
+    "nightlife",
+    "shopping"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0006",
+  "split": "test",
+  "request": {
+   "destination": "Osaka",
+   "start_date": "2027-05-24",
+   "days": 6,
+   "budget": 240000.0,
+   "currency": "JPY",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "food",
+    "cafes",
+    "adventure"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "test-0007",
+  "split": "test",
+  "request": {
+   "destination": "Florence",
+   "start_date": "2027-02-03",
+   "days": 4,
+   "budget": 6900.0,
+   "currency": "EUR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "cafes"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "test-0008",
+  "split": "test",
+  "request": {
+   "destination": "Vienna",
+   "start_date": "2027-03-22",
+   "days": 3,
+   "budget": 2700.0,
+   "currency": "EUR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "temples",
+    "wildlife"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "test-0009",
+  "split": "test",
+  "request": {
+   "destination": "Hoi An",
+   "start_date": "2027-01-20",
+   "days": 4,
+   "budget": 14000000.0,
+   "currency": "VND",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nightlife",
+    "shopping",
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0010",
+  "split": "test",
+  "request": {
+   "destination": "Siem Reap",
+   "start_date": "2027-06-12",
+   "days": 6,
+   "budget": 590.0,
+   "currency": "USD",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "food",
+    "adventure",
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0011",
+  "split": "test",
+  "request": {
+   "destination": "Kandy",
+   "start_date": "2027-06-16",
+   "days": 2,
+   "budget": 69000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "museums"
+   ],
+   "notes": "arriving by train in the morning on day 1"
+  }
+ },
+ {
+  "id": "test-0012",
+  "split": "test",
+  "request": {
+   "destination": "Bikaner",
+   "start_date": "2027-02-04",
+   "days": 1,
+   "budget": 4000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "shopping",
+    "art"
+   ],
+   "notes": "one of us uses a wheelchair"
+  }
+ },
+ {
+  "id": "test-0013",
+  "split": "test",
+  "request": {
+   "destination": "Florence",
+   "start_date": "2027-02-22",
+   "days": 5,
+   "budget": 2600.0,
+   "currency": "EUR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "art",
+    "temples"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "test-0014",
+  "split": "test",
+  "request": {
+   "destination": "Vienna",
+   "start_date": "2027-06-01",
+   "days": 2,
+   "budget": 750.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "markets",
+    "wildlife"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "test-0015",
+  "split": "test",
+  "request": {
+   "destination": "Kandy",
+   "start_date": "2027-01-01",
+   "days": 2,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "photography",
+    "beaches",
+    "food"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "test-0016",
+  "split": "test",
+  "request": {
+   "destination": "Kodaikanal",
+   "start_date": "2027-03-16",
+   "days": 3,
+   "budget": 78000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "nightlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0017",
+  "split": "test",
+  "request": {
+   "destination": "Osaka",
+   "start_date": "2027-05-14",
+   "days": 2,
+   "budget": 63000.0,
+   "currency": "JPY",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "wildlife",
+    "temples",
+    "art"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "test-0018",
+  "split": "test",
+  "request": {
+   "destination": "Gokarna",
+   "start_date": "2027-01-21",
+   "days": 4,
+   "budget": 18000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "adventure",
+    "wildlife"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "test-0019",
+  "split": "test",
+  "request": {
+   "destination": "Osaka",
+   "start_date": "2026-12-21",
+   "days": 2,
+   "budget": 27000.0,
+   "currency": "JPY",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "museums"
+   ],
+   "notes": "love street food"
+  }
+ },
+ {
+  "id": "test-0020",
+  "split": "test",
+  "request": {
+   "destination": "Bikaner",
+   "start_date": "2027-06-27",
+   "days": 4,
+   "budget": 40000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "nature",
+    "history"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "test-0021",
+  "split": "test",
+  "request": {
+   "destination": "Bikaner",
+   "start_date": "2027-04-09",
+   "days": 4,
+   "budget": 37000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "photography",
+    "food",
+    "architecture"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "test-0022",
+  "split": "test",
+  "request": {
+   "destination": "Kandy",
+   "start_date": "2027-05-07",
+   "days": 2,
+   "budget": 85000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "adventure",
+    "cafes"
+   ],
+   "notes": "no early mornings, start after 10am"
+  }
+ },
+ {
+  "id": "test-0023",
+  "split": "test",
+  "request": {
+   "destination": "Visakhapatnam",
+   "start_date": "2026-12-21",
+   "days": 2,
+   "budget": 15000.0,
+   "currency": "INR",
+   "travelers": 6,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "art",
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0024",
+  "split": "test",
+  "request": {
+   "destination": "Kodaikanal",
+   "start_date": "2026-12-29",
+   "days": 6,
+   "budget": 120000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "beaches",
+    "markets"
+   ],
+   "notes": "avoid long drives"
+  }
+ },
+ {
+  "id": "test-0025",
+  "split": "test",
+  "request": {
+   "destination": "Siem Reap",
+   "start_date": "2027-03-29",
+   "days": 4,
+   "budget": 280.0,
+   "currency": "USD",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "architecture",
+    "shopping",
+    "art"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "test-0026",
+  "split": "test",
+  "request": {
+   "destination": "Kandy",
+   "start_date": "2027-04-21",
+   "days": 6,
+   "budget": 47000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "nightlife",
+    "markets"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0027",
+  "split": "test",
+  "request": {
+   "destination": "Mussoorie",
+   "start_date": "2027-06-04",
+   "days": 5,
+   "budget": 28000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "shopping",
+    "photography"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "test-0028",
+  "split": "test",
+  "request": {
+   "destination": "Osaka",
+   "start_date": "2027-06-14",
+   "days": 4,
+   "budget": 350000.0,
+   "currency": "JPY",
+   "travelers": 4,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "temples",
+    "markets",
+    "museums"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "test-0029",
+  "split": "test",
+  "request": {
+   "destination": "Kodaikanal",
+   "start_date": "2027-05-16",
+   "days": 3,
+   "budget": 20000.0,
+   "currency": "INR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "packed",
+   "interests": [
+    "wildlife",
+    "art",
+    "photography"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "test-0030",
+  "split": "test",
+  "request": {
+   "destination": "Kandy",
+   "start_date": "2027-01-31",
+   "days": 2,
+   "budget": 64000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "architecture"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "test-0031",
+  "split": "test",
+  "request": {
+   "destination": "Florence",
+   "start_date": "2027-04-13",
+   "days": 1,
+   "budget": 680.0,
+   "currency": "EUR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "museums",
+    "hiking"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "test-0032",
+  "split": "test",
+  "request": {
+   "destination": "Visakhapatnam",
+   "start_date": "2027-01-01",
+   "days": 4,
+   "budget": 84000.0,
+   "currency": "INR",
+   "travelers": 5,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "shopping",
+    "nature",
+    "nightlife"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0033",
+  "split": "test",
+  "request": {
+   "destination": "Florence",
+   "start_date": "2027-03-27",
+   "days": 4,
+   "budget": 590.0,
+   "currency": "EUR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "architecture"
+   ],
+   "notes": "first time in the city"
+  }
+ },
+ {
+  "id": "test-0034",
+  "split": "test",
+  "request": {
+   "destination": "Siem Reap",
+   "start_date": "2027-02-25",
+   "days": 4,
+   "budget": 680.0,
+   "currency": "USD",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "balanced",
+   "interests": [
+    "history",
+    "shopping"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "test-0035",
+  "split": "test",
+  "request": {
+   "destination": "Hoi An",
+   "start_date": "2027-06-04",
+   "days": 3,
+   "budget": 10000000.0,
+   "currency": "VND",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "photography"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0036",
+  "split": "test",
+  "request": {
+   "destination": "Vienna",
+   "start_date": "2027-04-16",
+   "days": 4,
+   "budget": 1300.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "relaxed",
+   "interests": [
+    "beaches"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0037",
+  "split": "test",
+  "request": {
+   "destination": "Vienna",
+   "start_date": "2027-03-26",
+   "days": 1,
+   "budget": 1200.0,
+   "currency": "EUR",
+   "travelers": 5,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "cafes",
+    "photography",
+    "art"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0038",
+  "split": "test",
+  "request": {
+   "destination": "Bikaner",
+   "start_date": "2027-02-28",
+   "days": 6,
+   "budget": 42000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "relaxed",
+   "interests": [
+    "temples"
+   ],
+   "notes": "want one fancy dinner"
+  }
+ },
+ {
+  "id": "test-0039",
+  "split": "test",
+  "request": {
+   "destination": "Vienna",
+   "start_date": "2027-03-30",
+   "days": 2,
+   "budget": 270.0,
+   "currency": "EUR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "packed",
+   "interests": [
+    "beaches"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0040",
+  "split": "test",
+  "request": {
+   "destination": "Vienna",
+   "start_date": "2027-05-20",
+   "days": 2,
+   "budget": 920.0,
+   "currency": "EUR",
+   "travelers": 4,
+   "group_type": "friends",
+   "pace": "relaxed",
+   "interests": [
+    "adventure",
+    "museums",
+    "nature"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "test-0041",
+  "split": "test",
+  "request": {
+   "destination": "Visakhapatnam",
+   "start_date": "2027-03-15",
+   "days": 5,
+   "budget": 34000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "food",
+    "hiking"
+   ],
+   "notes": "prefer public transport"
+  }
+ },
+ {
+  "id": "test-0042",
+  "split": "test",
+  "request": {
+   "destination": "Hoi An",
+   "start_date": "2027-05-17",
+   "days": 2,
+   "budget": 3800000.0,
+   "currency": "VND",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "temples"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0043",
+  "split": "test",
+  "request": {
+   "destination": "Kandy",
+   "start_date": "2027-03-18",
+   "days": 2,
+   "budget": 46000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "balanced",
+   "interests": [
+    "history"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0044",
+  "split": "test",
+  "request": {
+   "destination": "Kodaikanal",
+   "start_date": "2027-06-16",
+   "days": 3,
+   "budget": 27000.0,
+   "currency": "INR",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "wildlife"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ },
+ {
+  "id": "test-0045",
+  "split": "test",
+  "request": {
+   "destination": "Florence",
+   "start_date": "2027-05-28",
+   "days": 6,
+   "budget": 570.0,
+   "currency": "EUR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "photography",
+    "food",
+    "art"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0046",
+  "split": "test",
+  "request": {
+   "destination": "Osaka",
+   "start_date": "2027-04-17",
+   "days": 3,
+   "budget": 37000.0,
+   "currency": "JPY",
+   "travelers": 1,
+   "group_type": "solo",
+   "pace": "balanced",
+   "interests": [
+    "temples"
+   ],
+   "notes": "vegetarian food only"
+  }
+ },
+ {
+  "id": "test-0047",
+  "split": "test",
+  "request": {
+   "destination": "Kodaikanal",
+   "start_date": "2027-05-21",
+   "days": 3,
+   "budget": 12000.0,
+   "currency": "INR",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "packed",
+   "interests": [
+    "nightlife",
+    "art",
+    "nature"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0048",
+  "split": "test",
+  "request": {
+   "destination": "Kodaikanal",
+   "start_date": "2027-04-10",
+   "days": 3,
+   "budget": 33000.0,
+   "currency": "INR",
+   "travelers": 3,
+   "group_type": "family",
+   "pace": "packed",
+   "interests": [
+    "hiking"
+   ],
+   "notes": ""
+  }
+ },
+ {
+  "id": "test-0049",
+  "split": "test",
+  "request": {
+   "destination": "Osaka",
+   "start_date": "2027-01-30",
+   "days": 1,
+   "budget": 96000.0,
+   "currency": "JPY",
+   "travelers": 2,
+   "group_type": "couple",
+   "pace": "balanced",
+   "interests": [
+    "food",
+    "architecture"
+   ],
+   "notes": "travelling with a toddler"
+  }
+ }
+]

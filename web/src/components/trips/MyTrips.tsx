@@ -1,12 +1,12 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element -- Unsplash images are hotlinked as their API terms require */
-import { ArrowLeft, CalendarDays, Plus, Trash2 } from "lucide-react";
+import { CalendarDays, Plus, Trash2 } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import AccountButton from "@/components/auth/AccountButton";
 import { useUser } from "@/components/auth/useUser";
-import Logo from "@/components/Logo";
+import SiteFooter from "@/components/SiteFooter";
+import SiteHeader from "@/components/SiteHeader";
 import { destinationPhotos } from "@/lib/api";
 import { addDays, niceDate } from "@/lib/format";
 import { supabaseConfigured } from "@/lib/supabase";
@@ -16,7 +16,7 @@ import SignInPrompt from "./SignInPrompt";
 
 function scoreTone(score: number | null) {
   if (score == null) return "text-ink-3";
-  return score >= 85 ? "text-teal" : score >= 60 ? "text-accent" : "text-[#ff8a7a]";
+  return score >= 85 ? "text-teal" : score >= 60 ? "text-amber" : "text-danger";
 }
 
 function TripCard({ trip, onDelete }: { trip: TripSummary; onDelete: () => void }) {
@@ -27,17 +27,17 @@ function TripCard({ trip, onDelete }: { trip: TripSummary; onDelete: () => void 
   }, [trip.destination]);
   const end = trip.start_date && trip.days ? addDays(trip.start_date, trip.days - 1) : null;
   return (
-    <li className="group relative overflow-hidden rounded-3xl border border-line bg-surface-1 transition hover:border-accent/40">
+    <li className="card group relative overflow-hidden rounded-[24px] p-0 transition duration-300 hover:-translate-y-1 hover:shadow-pop">
       <Link href={`/trips/${trip.id}`} className="block">
-        <div className="relative h-40 bg-surface-2" style={{ backgroundColor: photo?.color ?? undefined }}>
+        <div className="relative h-48 bg-surface-2" style={{ backgroundColor: photo?.color ?? undefined }}>
           {photo && <img src={photo.thumb ?? photo.url} alt={photo.alt} className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />}
-          <div className="absolute inset-0 bg-gradient-to-t from-surface-1 via-surface-1/20 to-transparent" />
-          <span className={`absolute right-3 top-3 rounded-full bg-bg/70 px-2.5 py-1 text-sm font-semibold backdrop-blur ${scoreTone(trip.score)}`}>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+          <span className={`absolute right-3 top-3 rounded-full bg-surface-1/90 px-2.5 py-1 text-sm font-bold shadow-card backdrop-blur ${scoreTone(trip.score)}`}>
             {trip.score ?? "–"}<span className="text-ink-3">/100</span>
           </span>
         </div>
-        <div className="p-4 pt-1">
-          <h2 className="line-clamp-2 font-display text-lg font-semibold leading-snug">{trip.title}</h2>
+        <div className="p-5">
+          <h2 className="line-clamp-2 text-lg font-bold leading-snug">{trip.title}</h2>
           <p className="mt-1 text-sm text-ink-2">{trip.destination}</p>
           {trip.start_date && (
             <p className="mt-2 inline-flex items-center gap-1.5 text-xs text-ink-3">
@@ -51,7 +51,7 @@ function TripCard({ trip, onDelete }: { trip: TripSummary; onDelete: () => void 
         onBlur={() => setConfirm(false)}
         aria-label={confirm ? "Confirm delete" : `Delete ${trip.title}`}
         className={`absolute bottom-3 right-3 flex items-center gap-1 rounded-full px-2.5 py-1.5 text-xs transition ${confirm
-          ? "bg-[#ff6b5a] text-white" : "text-ink-3 opacity-0 hover:bg-white/5 hover:text-ink focus:opacity-100 group-hover:opacity-100"}`}
+          ? "bg-danger text-white" : "text-ink-3 hover:bg-surface-2 hover:text-danger sm:opacity-0 sm:focus:opacity-100 sm:group-hover:opacity-100"}`}
       >
         <Trash2 className="size-3.5" aria-hidden /> {confirm && "Delete?"}
       </button>
@@ -81,18 +81,10 @@ export default function MyTrips() {
   };
 
   return (
-    <div className="aurora min-h-dvh">
-      <header className="mx-auto flex max-w-6xl items-center gap-3 px-5 py-5 sm:px-8">
-        <Logo />
-        <div className="ml-auto flex items-center gap-2">
-          <Link href="/" className="flex items-center gap-1.5 rounded-full bg-white/5 px-3 py-1.5 text-sm hover:bg-white/10">
-            <ArrowLeft className="size-4" aria-hidden /> Home
-          </Link>
-          <AccountButton />
-        </div>
-      </header>
+    <div className="wash flex min-h-dvh flex-col">
+      <SiteHeader />
 
-      <main className="mx-auto max-w-6xl px-5 pb-20 pt-6 sm:px-8">
+      <main className="mx-auto w-full max-w-7xl flex-1 px-4 pb-24 pt-28 sm:px-6 sm:pt-32 lg:px-8">
         {!supabaseConfigured ? (
           <p className="text-ink-2">Saving trips needs Supabase settings in <code>.env.local</code>.</p>
         ) : !ready ? (
@@ -105,20 +97,20 @@ export default function MyTrips() {
           <>
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
-                <p className="text-sm font-medium uppercase tracking-[0.2em] text-accent">Saved</p>
-                <h1 className="mt-1 font-display text-4xl font-semibold tracking-tight sm:text-5xl">My trips</h1>
+                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-accent">Saved</p>
+                <h1 className="mt-2 text-4xl font-bold sm:text-5xl">My trips</h1>
               </div>
-              <Link href="/#plan" className="inline-flex items-center gap-2 rounded-full bg-accent px-4 py-2 font-semibold text-[#1a1206]">
+              <Link href="/#plan" className="inline-flex h-11 items-center gap-2 rounded-full bg-ink px-5 font-semibold text-bg transition hover:opacity-90">
                 <Plus className="size-4" aria-hidden /> Plan a new trip
               </Link>
             </div>
-            {error && <p role="alert" className="mt-6 rounded-2xl border border-[#ff6b5a]/40 bg-[#ff6b5a]/10 px-4 py-3 text-sm">{error}</p>}
+            {error && <p role="alert" className="mt-6 rounded-2xl border border-danger/30 bg-danger-soft px-4 py-3 text-sm text-danger">{error}</p>}
             {trips == null ? (
               <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {[0, 1, 2].map((i) => <li key={i} className="skeleton h-64 rounded-3xl" />)}
               </ul>
             ) : trips.length === 0 ? (
-              <div className="mt-10 rounded-3xl border border-dashed border-line p-10 text-center text-ink-2">
+              <div className="mt-10 rounded-[28px] border-2 border-dashed border-line-strong p-12 text-center text-ink-2">
                 No saved trips yet. Plan one and press <span className="text-ink">Save</span> at the top of the page.
               </div>
             ) : (
@@ -129,6 +121,7 @@ export default function MyTrips() {
           </>
         )}
       </main>
+      <SiteFooter />
     </div>
   );
 }

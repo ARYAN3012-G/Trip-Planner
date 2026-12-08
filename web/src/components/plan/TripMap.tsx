@@ -5,7 +5,8 @@ import type { GeoJSONSource, Map as MLMap, Marker } from "maplibre-gl";
 import { useEffect, useRef, useState } from "react";
 import type { Day } from "@/lib/types";
 
-const STYLE = "https://tiles.openfreemap.org/styles/dark";
+// Bright, readable street map (OpenFreeMap "liberty"), in both themes.
+const STYLE = "https://tiles.openfreemap.org/styles/liberty";
 
 export interface StopRef {
   day: number;
@@ -56,7 +57,9 @@ export default function TripMap({
   selectedDay,
   activeStop,
   onStopClick,
+  className = "",
 }: {
+  className?: string;
   days: Day[];
   selectedDay: number | null;
   activeStop: StopRef | null;
@@ -98,16 +101,16 @@ export default function TripMap({
         map.addLayer({
           id: "routes-glow", type: "line", source: "routes",
           layout: { "line-cap": "round", "line-join": "round" },
-          paint: { "line-color": "#f5b14c", "line-width": 10, "line-blur": 8, "line-opacity": ["case", ["==", ["get", "active"], 1], 0.35, 0] },
+          paint: { "line-color": "#ffffff", "line-width": 8, "line-opacity": ["case", ["==", ["get", "active"], 1], 0.9, 0] },
         });
         map.addLayer({
           id: "routes", type: "line", source: "routes",
           layout: { "line-cap": "round", "line-join": "round" },
           paint: {
-            "line-color": ["case", ["==", ["get", "active"], 1], "#f5b14c", "#67728a"],
-            "line-width": ["case", ["==", ["get", "active"], 1], 3, 1.5],
-            "line-opacity": ["case", ["==", ["get", "active"], 1], 0.95, 0.45],
-            "line-dasharray": [2, 1.5],
+            "line-color": ["case", ["==", ["get", "active"], 1], "#e8502a", "#8a8f9c"],
+            "line-width": ["case", ["==", ["get", "active"], 1], 4, 2],
+            "line-opacity": ["case", ["==", ["get", "active"], 1], 1, 0.5],
+            "line-dasharray": [1.5, 1.2],
           },
         });
         setReady(true);
@@ -142,8 +145,8 @@ export default function TripMap({
         onStopClick?.({ day: stop.day, index: stop.index });
       });
       const popup = new ml.Popup({ offset: 18, closeButton: false, maxWidth: "240px" }).setHTML(
-        `<p style="font-size:11px;color:var(--text-muted);margin:0">Day ${stop.day} · ${esc(stop.time)}</p>` +
-          `<p style="font-weight:600;margin:2px 0 0">${esc(stop.title)}</p>` +
+        `<p style="font-size:11px;font-weight:600;color:var(--accent);margin:0">Day ${stop.day} · ${esc(stop.time)}</p>` +
+          `<p style="font-weight:700;margin:2px 0 0">${esc(stop.title)}</p>` +
           `<p style="font-size:12px;color:var(--text-secondary);margin:2px 0 0">${esc(stop.place)}</p>`,
       );
       const marker = new ml.Marker({ element: wrap }).setLngLat([stop.lon, stop.lat]).setPopup(popup).addTo(map);
@@ -180,23 +183,26 @@ export default function TripMap({
     if (!ready || !map || !activeStop) return;
     const m = markers.current.find((x) => x.stop.day === activeStop.day && x.stop.index === activeStop.index);
     if (!m) return;
-    markers.current.forEach((x) => x.marker.getPopup()?.remove());
+    markers.current.forEach((x) => {
+      x.marker.getPopup()?.remove();
+      x.el.setAttribute("data-focus", x === m ? "1" : "0");
+    });
     map.flyTo({ center: [m.stop.lon, m.stop.lat], zoom: Math.max(map.getZoom(), 14.5), duration: 900 });
     m.marker.togglePopup();
   }, [ready, activeStop]);
 
   return (
-    <div className="relative h-full w-full overflow-hidden rounded-3xl border border-line bg-surface-1">
+    <div className={`relative h-full w-full overflow-hidden bg-surface-2 ${className}`}>
       {/* MapLibre sets position:relative on this element, so size it with h-full/w-full, not inset-0 */}
       <div ref={box} className="h-full w-full" />
       {!ready && !failed && <div className="skeleton absolute inset-0" aria-hidden />}
       {failed && (
-        <div className="absolute inset-0 grid place-items-center p-6 text-center text-sm text-ink-2">
+        <div className="absolute inset-0 grid place-items-center bg-surface-2 p-6 text-center text-sm text-ink-2">
           The map couldn&apos;t load. Check your connection; the itinerary still works.
         </div>
       )}
       {ready && stops.length === 0 && (
-        <div className="glass absolute left-4 top-4 rounded-xl px-3 py-2 text-sm text-ink-2">No stops could be placed on the map.</div>
+        <div className="absolute left-4 top-4 rounded-xl border border-line bg-surface-1 px-3 py-2 text-sm text-ink-2 shadow-card">No stops could be placed on the map.</div>
       )}
     </div>
   );

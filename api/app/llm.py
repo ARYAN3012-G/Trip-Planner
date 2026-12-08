@@ -48,10 +48,37 @@ def parse_json_object(text: str) -> object:
     return obj
 
 
+def daily_quota_cooldown(e: Exception) -> float | None:
+    """Seconds until a used-up daily quota resets, or None if this is not a daily-quota error."""
+    msg = str(e)
+    low = msg.lower()
+    if not any(k in low for k in ("perday", "per day", "requests per day", "tokens per day", "(rpd)", "(tpd)")):
+        return None
+    m = re.search(r"retryDelay'?\"?:\s*'?\"?(\d+)s", msg)
+    if m:
+        return float(m.group(1))
+    m = re.search(r"(?:retry|try again) in (?:(\d+)h)?(?:(\d+)m)?(?:([\d.]+)s)?", msg, re.IGNORECASE)
+    if m and any(m.groups()):
+        h, mi, sec = (float(x) if x else 0.0 for x in m.groups())
+        return h * 3600 + mi * 60 + sec
+    return 3600.0
+
+
 def is_transient(e: Exception) -> bool:
-    """Overload / rate-limit errors worth a short retry on the same model."""
+    """Overload / per-minute rate-limit errors worth a short retry on the same model."""
+    if daily_quota_cooldown(e) is not None:
+        return False  # waiting seconds will not help; move to the next model
     msg = str(e).lower()
     return any(k in msg for k in ("503", "unavailable", "high demand", "overloaded", "429", "rate limit", "resource_exhausted"))
+
+
+def retry_after(e: Exception, default: float) -> float:
+    """The wait the provider asks for ("try again in 7.5s"), capped at 30 s; else `default`."""
+    m = re.search(r"(?:try again|retry) in ([\d.]+)\s*(ms|s)\b", str(e), re.IGNORECASE)
+    if not m:
+        return default
+    secs = float(m.group(1)) / (1000 if m.group(2).lower() == "ms" else 1)
+    return min(max(secs, default), 30.0)
 
 
 def gemini_provider(api_key: str, model: str, settings: Settings | None = None) -> ProviderFn:
@@ -116,6 +143,7 @@ class LLM:
         self.providers = providers
         self.retry_delays = retry_delays
         self.settings = settings  # for tracing; None = no tracing
+        self._cooldown_until: dict[str, float] = {}  # provider -> time its daily quota resets
 
     def _call(self, call: ProviderFn, system: str, user: str) -> str:
         """Call one provider, retrying briefly on overload / rate-limit errors."""
@@ -125,8 +153,9 @@ class LLM:
             except Exception as e:
                 if delay is None or not is_transient(e):
                     raise
-                log.info("model busy, retrying in %.0fs: %s", delay, str(e)[:120])
-                time.sleep(delay)
+                wait = retry_after(e, delay)
+                log.info("model busy, retrying in %.0fs: %s", wait, str(e)[:120])
+                time.sleep(wait)
         raise AssertionError("unreachable")
 
     @classmethod
@@ -155,12 +184,20 @@ class LLM:
         """Ask for JSON matching `model`. Returns (parsed object, provider name)."""
         errors: list[str] = []
         for name, call in self.providers:
+            if self._cooldown_until.get(name, 0) > time.time():
+                errors.append(f"{name}: daily quota used up")
+                continue
             prompt = user
             for attempt in range(2):
                 try:
                     raw = self._traced_call(name, call, system, prompt, attempt + 1)
                 except Exception as e:  # rate limit, network, auth: move to next provider
-                    log.warning("provider %s failed: %s", name, e)
+                    cool = daily_quota_cooldown(e)
+                    if cool is not None:
+                        self._cooldown_until[name] = time.time() + cool
+                        log.warning("provider %s daily quota used up; skipping it for %.0f min", name, cool / 60)
+                    else:
+                        log.warning("provider %s failed: %s", name, str(e)[:300])
                     errors.append(f"{name}: {type(e).__name__}: {str(e)[:200]}")
                     break
                 try:

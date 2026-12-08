@@ -39,7 +39,7 @@ export default function AccountButton() {
   }, [open]);
 
   if (!supabaseConfigured) return null;
-  if (!ready) return <span className="skeleton size-9 rounded-full" aria-hidden />;
+  if (!ready) return <span className="skeleton size-10 rounded-full" aria-hidden />;
 
   if (!user) {
     return (
@@ -53,7 +53,7 @@ export default function AccountButton() {
             setBusy(false);
           }
         }}
-        className="flex items-center gap-2 rounded-full border border-line bg-white/5 px-3 py-1.5 text-sm text-ink hover:bg-white/10 disabled:opacity-60"
+        className="flex h-10 items-center gap-2 rounded-full border border-line bg-surface-1 px-3 text-sm font-medium text-ink transition hover:shadow-card disabled:opacity-60 sm:px-4"
       >
         <GoogleMark /> <span className="hidden sm:inline">{busy ? "Opening Google…" : "Sign in"}</span>
       </button>
@@ -65,21 +65,21 @@ export default function AccountButton() {
   return (
     <div ref={box} className="relative">
       <button onClick={() => setOpen((o) => !o)} aria-haspopup="menu" aria-expanded={open} aria-label="Account"
-        className="grid size-9 place-items-center overflow-hidden rounded-full border border-line bg-surface-2 text-sm font-semibold hover:border-accent/60">
+        className="grid size-10 place-items-center overflow-hidden rounded-full border-2 border-surface-1 bg-surface-2 text-sm font-semibold shadow-card ring-1 ring-line transition hover:ring-accent/60">
         {avatar ? <img src={avatar} alt="" referrerPolicy="no-referrer" className="size-full object-cover" /> : name.slice(0, 1).toUpperCase()}
       </button>
       {open && (
-        <div role="menu" className="glass absolute right-0 top-11 z-50 w-60 rounded-2xl p-2 text-sm shadow-2xl">
+        <div role="menu" className="absolute right-0 top-12 z-50 w-64 rounded-2xl border border-line bg-surface-1 p-2 text-sm shadow-pop">
           <div className="px-3 py-2">
             <p className="truncate font-medium text-ink">{name}</p>
             {user.email && <p className="truncate text-xs text-ink-3">{user.email}</p>}
           </div>
           <Link role="menuitem" href="/trips" onClick={() => setOpen(false)}
-            className="flex items-center gap-2 rounded-xl px-3 py-2 text-ink-2 hover:bg-white/5 hover:text-ink">
+            className="flex items-center gap-2 rounded-xl px-3 py-2 text-ink-2 hover:bg-surface-2 hover:text-ink">
             <BookmarkCheck className="size-4" aria-hidden /> My trips
           </Link>
           <button role="menuitem" onClick={async () => { setOpen(false); await signOut(); }}
-            className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-ink-2 hover:bg-white/5 hover:text-ink">
+            className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-ink-2 hover:bg-surface-2 hover:text-ink">
             <LogOut className="size-4" aria-hidden /> Sign out
           </button>
         </div>

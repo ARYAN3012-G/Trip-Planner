@@ -35,6 +35,10 @@ class State(TypedDict, total=False):
     issues: list[Issue]
     first_draft: Itinerary
     first_issues: list[Issue]
+    best_itinerary: Itinerary  # best-scoring version so far: a fix round can make things worse
+    best_issues: list[Issue]
+    planner_prompt: str  # the exact draft prompt, kept for fine-tuning data
+    draft_provider: str
     fix_rounds: int
     provider: str
     score: int
@@ -75,13 +79,10 @@ def build_graph(llm: LLM, settings: Settings | None = None):
 
     def draft(state: State) -> dict[str, Any]:
         req = state["request"]
-        it, provider = llm.json(
-            prompts.PLANNER_SYSTEM,
-            prompts.planner_user(req, state.get("weather", []), state.get("holidays", {})),
-            Itinerary,
-        )
+        user = prompts.planner_user(req, state.get("weather", []), state.get("holidays", {}))
+        it, provider = llm.json(prompts.PLANNER_SYSTEM, user, Itinerary)
         n = sum(len(d.activities) for d in it.days)
-        return {"itinerary": it, "provider": provider,
+        return {"itinerary": it, "provider": provider, "planner_prompt": user, "draft_provider": provider,
                 "steps": _step("draft", f"Drafted '{it.title}': {len(it.days)} days, {n} stops ({provider})")}
 
     def enrich(state: State) -> dict[str, Any]:
@@ -129,6 +130,8 @@ def build_graph(llm: LLM, settings: Settings | None = None):
         update: dict[str, Any] = {"issues": issues}
         if "first_draft" not in state:
             update["first_draft"], update["first_issues"] = state["itinerary"], issues
+        if "best_issues" not in state or score(issues) >= score(state["best_issues"]):
+            update["best_itinerary"], update["best_issues"] = state["itinerary"], issues
         if blocking:
             kinds = ", ".join(sorted({i.kind.replace("_", " ") for i in blocking}))
             msg = f"Found {len(blocking)} problem(s): {kinds}"
@@ -151,9 +154,14 @@ def build_graph(llm: LLM, settings: Settings | None = None):
                 "steps": _step("fix", f"Fixing {len(blocking)} problem(s), round {rounds}")}
 
     def finalize(state: State) -> dict[str, Any]:
-        sc = score(state["issues"])
-        it = state["itinerary"]
-        return {"score": sc, "steps": _step(
+        it, issues = state["itinerary"], state["issues"]
+        update: dict[str, Any] = {}
+        best = state.get("best_issues")
+        if best is not None and score(best) > score(issues):
+            it, issues = state["best_itinerary"], best
+            update = {"itinerary": it, "issues": issues}
+        sc = score(issues)
+        return {**update, "score": sc, "steps": _step(
             "finalize", f"Plan ready: quality {sc}/100, est. {it.total_cost():,.0f} {state['request'].currency}")}
 
     def route_after_check(state: State) -> str:
