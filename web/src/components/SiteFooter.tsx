@@ -29,7 +29,13 @@ export default function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-line">
-        <p className="mx-auto max-w-7xl px-4 py-5 text-xs text-ink-3 sm:px-6 lg:px-8">© {2026} TripPilot. Always double-check bookings and opening hours before you go.</p>
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-5 text-xs text-ink-3 sm:px-6 lg:px-8">
+          <p>© {2026} TripPilot. Always double-check bookings and opening hours before you go.</p>
+          <p className="flex gap-4">
+            <Link href="/privacy" className="hover:text-ink">Privacy</Link>
+            <Link href="/terms" className="hover:text-ink">Terms</Link>
+          </p>
+        </div>
       </div>
     </footer>
   );

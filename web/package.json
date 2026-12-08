@@ -10,6 +10,7 @@
     "postinstall": "node scripts/copy-maplibre-worker.mjs"
   },
   "dependencies": {
+    "@react-pdf/renderer": "^4.9.2",
     "@supabase/supabase-js": "^2.120.0",
     "clsx": "^2.1.1",
     "cobe": "^2.1.0",

@@ -2,7 +2,7 @@
 
 /* eslint-disable @next/next/no-img-element -- Unsplash images are hotlinked as their API terms require */
 import {
-  CalendarDays, CalendarPlus, Check, FileDown, Gauge, Lightbulb, Link2, List, Map as MapIcon, MapPin, MoreHorizontal,
+  CalendarDays, CalendarPlus, Check, FileDown, Gauge, Lightbulb, Link2, List, Loader2, Map as MapIcon, MapPin, MoreHorizontal,
   Plus, RotateCcw, ShieldCheck, Sparkles, Users, Wallet,
 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
@@ -64,7 +64,7 @@ async function replayExample(name: string, onStep: (s: Step) => void): Promise<P
 }
 
 /** "More" menu: calendar, PDF, new trip, theme. */
-function MoreMenu({ onCalendar, onPdf }: { onCalendar: () => void; onPdf: () => void }) {
+function MoreMenu({ onCalendar, onPdf, busy }: { onCalendar: () => void; onPdf: () => void; busy?: boolean }) {
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -84,7 +84,7 @@ function MoreMenu({ onCalendar, onPdf }: { onCalendar: () => void; onPdf: () => 
     <div ref={box} className="relative">
       <button onClick={() => setOpen((o) => !o)} aria-haspopup="menu" aria-expanded={open} aria-label="More actions"
         className="grid size-10 place-items-center rounded-full border border-line bg-surface-1 text-ink-2 transition hover:text-ink hover:shadow-card">
-        <MoreHorizontal className="size-5" aria-hidden />
+        {busy ? <Loader2 className="size-5 animate-spin text-accent" aria-hidden /> : <MoreHorizontal className="size-5" aria-hidden />}
       </button>
       <AnimatePresence>
         {open && (
@@ -92,7 +92,8 @@ function MoreMenu({ onCalendar, onPdf }: { onCalendar: () => void; onPdf: () => 
             transition={{ duration: 0.15 }}
             className="absolute right-0 top-12 z-50 w-60 origin-top-right rounded-2xl border border-line bg-surface-1 p-1.5 shadow-pop">
             <button role="menuitem" className={item} onClick={() => { setOpen(false); onPdf(); }}>
-              <FileDown className="size-4" aria-hidden /> Download PDF
+              {busy ? <Loader2 className="size-4 animate-spin" aria-hidden /> : <FileDown className="size-4" aria-hidden />}
+              {busy ? "Making your PDF…" : "Download PDF"}
             </button>
             <button role="menuitem" className={item} onClick={() => { setOpen(false); onCalendar(); }}>
               <CalendarPlus className="size-4" aria-hidden /> Add to calendar
@@ -151,6 +152,7 @@ export default function PlanView({ request, example, saved }: PlanViewProps) {
   const [autoSave, setAutoSave] = useState(false);
   const [tab, setTab] = useState<Tab>("itinerary");
   const [mapOpen, setMapOpen] = useState(false);
+  const [pdfBusy, setPdfBusy] = useState(false);
   const started = useRef<string | null>(null);
   const elapsed = useElapsed(status === "planning");
   const key = useMemo(() => JSON.stringify(request), [request]);
@@ -251,6 +253,21 @@ export default function PlanView({ request, example, saved }: PlanViewProps) {
   };
 
   const hero = photos[0];
+
+  // A real PDF file, made in the browser; the print dialog is only the fallback if that fails.
+  const downloadPdf = async () => {
+    if (!result || pdfBusy) return;
+    setPdfBusy(true);
+    try {
+      const { downloadTripPdf } = await import("./TripPdf");
+      await downloadTripPdf({ request, result, photo: hero });
+    } catch {
+      window.print();
+    } finally {
+      setPdfBusy(false);
+    }
+  };
+
   const it = result?.itinerary;
   const flaggedByDay = (day: number) => (result?.issues ?? []).filter((i) => i.day === day && i.severity !== "info").length;
   const endDate = addDays(request.start_date, request.days - 1);
@@ -274,7 +291,7 @@ export default function PlanView({ request, example, saved }: PlanViewProps) {
                 {copied ? <Check className="size-4 text-teal" aria-hidden /> : <Link2 className="size-4" aria-hidden />}
                 <span className="hidden sm:inline">{copied ? "Link copied" : "Share"}</span>
               </button>
-              <MoreMenu onCalendar={() => downloadIcs(result)} onPdf={() => window.print()} />
+              <MoreMenu onCalendar={() => downloadIcs(result)} onPdf={downloadPdf} busy={pdfBusy} />
             </>
           ) : (
             <ThemeToggle />
