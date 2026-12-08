@@ -1,0 +1,36 @@
+# Render blueprint: the TripPilot API as a free Docker web service.
+# Render asks for the values marked sync: false when you create the blueprint; they are stored as secrets there.
+services:
+  - type: web
+    name: trippilot-api
+    runtime: docker
+    plan: free
+    rootDir: api
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: UNSPLASH_ACCESS_KEY
+        sync: false
+      - key: LANGFUSE_PUBLIC_KEY
+        sync: false
+      - key: LANGFUSE_SECRET_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash
+      - key: GEMINI_FALLBACK_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: LANGFUSE_HOST
+        value: https://cloud.langfuse.com
+      - key: CORS_ORIGIN_REGEX
+        value: https://.*\.vercel\.app
+      - key: PLANS_PER_HOUR
+        value: "5"
+      - key: PARSES_PER_HOUR
+        value: "20"

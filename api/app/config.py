@@ -36,6 +36,11 @@ class Settings(BaseSettings):
     place_radius_km: float = 250.0
     http_timeout_s: float = 20.0
     cors_origins: str = "http://localhost:3000"
+    # Extra allowed website origins as a regex, e.g. r"https://.*\.vercel\.app" for Vercel deploys.
+    cors_origin_regex: str = ""
+    # Per-visitor limits on the endpoints that use AI quota (0 = no limit). Shared free quota needs this.
+    plans_per_hour: int = 0
+    parses_per_hour: int = 0
     user_agent: str = "TripPilot/0.1 (trip-planner demo)"
 
 
