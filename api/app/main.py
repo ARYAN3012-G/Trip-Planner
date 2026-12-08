@@ -96,6 +96,12 @@ class PlacesIn(BaseModel):
     places: list[PlaceRef] = Field(max_length=60)
 
 
+@app.api_route("/", methods=["GET", "HEAD"])
+def root() -> dict:
+    """Friendly landing response instead of a 404 for anyone opening the bare API address."""
+    return {"name": "TripPilot API", "status": "running", "health": "/health", "docs": "/docs"}
+
+
 @app.get("/health")
 def health() -> dict:
     try:
